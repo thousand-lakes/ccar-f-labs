@@ -1,6 +1,6 @@
 """Stock items."""
 from dataclasses import dataclass
-from ..utils import to_cents
+from ..utils.money import Money
 
 
 @dataclass
@@ -12,7 +12,7 @@ class StockItem:
     reorder_level: int = 5
 
     def value_cents(self) -> int:
-        return to_cents(self.unit_price) * self.quantity
+        return Money.from_amount(self.unit_price).cents * self.quantity
 
     def needs_reorder(self) -> bool:
         return self.quantity <= self.reorder_level

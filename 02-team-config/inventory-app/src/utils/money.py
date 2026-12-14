@@ -15,5 +15,9 @@ class Money:
     def __add__(self, other: "Money") -> "Money":
         return Money(self.cents + other.cents)
 
+    def to_dollars(self) -> float:
+        """Only for the API boundary: everything inside stays in cents."""
+        return self.cents / 100
+
     def __str__(self) -> str:
         return f"${self.cents / 100:,.2f}"

@@ -1,7 +1,7 @@
 """Daily stock report."""
 from datetime import date
 from ..utils.dates import fmt_date
-from ..utils import to_cents, from_cents
+from ..utils.money import Money
 
 
 def daily_header(today: date) -> str:
@@ -9,4 +9,4 @@ def daily_header(today: date) -> str:
 
 
 def total_value(items) -> float:
-    return from_cents(sum(to_cents(i.unit_price) * i.quantity for i in items))
+    return Money(sum(Money.from_amount(i.unit_price).cents * i.quantity for i in items)).to_dollars()

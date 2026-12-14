@@ -1,7 +1,7 @@
 """Customer orders."""
 from dataclasses import dataclass, field
 from datetime import date
-from ..utils.legacy_money import to_cents
+from ..utils.money import Money
 
 
 @dataclass
@@ -18,4 +18,4 @@ class Order:
     lines: list = field(default_factory=list)
 
     def total_cents(self) -> int:
-        return sum(to_cents(l.unit_price) * l.quantity for l in self.lines)
+        return sum(Money.from_amount(l.unit_price).cents * l.quantity for l in self.lines)
