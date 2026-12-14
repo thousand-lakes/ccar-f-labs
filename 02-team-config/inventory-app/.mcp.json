@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "warehouse-stock": {
+      "command": "python3",
+      "args": ["mcp/stock_server.py"],
+      "env": { "INVENTORY_API_TOKEN": "${INVENTORY_API_TOKEN}" }
+    }
+  }
+}
