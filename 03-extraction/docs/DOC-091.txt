@@ -1,0 +1,10 @@
+From: billing@northwind.example
+Subject: Invoice IN-20260091
+
+Hi team,
+
+Thanks again for the order on October 30th, 2026. As discussed we're billing you for 1 x standing desk at $420.00 each, 5 x ergonomic chair at $189.00 each. The PO reference is in the framework contract you signed with us.
+That comes to $1,365.00 in total. Payable on receipt.
+
+Best,
+Accounts, Northwind Furniture

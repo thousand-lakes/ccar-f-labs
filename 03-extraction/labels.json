@@ -1,0 +1,2964 @@
+[
+ {
+  "doc_id": "DOC-001",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260001",
+  "po_number": "PO-85287",
+  "invoice_date": "2026-09-28",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 5,
+    "unit_price": 39.0,
+    "amount": 195.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 2,
+    "unit_price": 22.75,
+    "amount": 45.5
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 6,
+    "unit_price": 79.9,
+    "amount": 479.4
+   }
+  ],
+  "stated_total": 785.4,
+  "calculated_total": 764.9,
+  "conflict_detected": true,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-002",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260002",
+  "po_number": "PO-71095",
+  "invoice_date": "2026-11-11",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 2,
+    "unit_price": 39.0,
+    "amount": 78.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 5,
+    "unit_price": 79.9,
+    "amount": 399.5
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   }
+  ],
+  "stated_total": 1233.5,
+  "calculated_total": 1233.5,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-003",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "INV-20260003",
+  "po_number": "PO-35236",
+  "invoice_date": "2026-11-14",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 2,
+    "unit_price": 189.0,
+    "amount": 378.0
+   }
+  ],
+  "stated_total": 378.0,
+  "calculated_total": 378.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-004",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260004",
+  "po_number": null,
+  "invoice_date": "2026-10-21",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 5,
+    "unit_price": 64.5,
+    "amount": 322.5
+   }
+  ],
+  "stated_total": 337.5,
+  "calculated_total": 322.5,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-005",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "R-20260005",
+  "po_number": "PO-24993",
+  "invoice_date": "2026-09-24",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 4,
+    "unit_price": 120.0,
+    "amount": 480.0
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 1,
+    "unit_price": 31.0,
+    "amount": 31.0
+   }
+  ],
+  "stated_total": 830.6,
+  "calculated_total": 830.6,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-006",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "INV-20260006",
+  "po_number": null,
+  "invoice_date": "2026-11-02",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 1,
+    "unit_price": 189.0,
+    "amount": 189.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 4,
+    "unit_price": 22.75,
+    "amount": 91.0
+   }
+  ],
+  "stated_total": 280.0,
+  "calculated_total": 280.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-007",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260007",
+  "po_number": "PO-26300",
+  "invoice_date": "2026-10-11",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 6,
+    "unit_price": 31.0,
+    "amount": 186.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 4,
+    "unit_price": 45.0,
+    "amount": 180.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 5,
+    "unit_price": 189.0,
+    "amount": 945.0
+   }
+  ],
+  "stated_total": 1311.0,
+  "calculated_total": 1311.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-008",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260008",
+  "po_number": "PO-20394",
+  "invoice_date": "2026-09-01",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 5,
+    "unit_price": 420.0,
+    "amount": 2100.0
+   }
+  ],
+  "stated_total": 2120.5,
+  "calculated_total": 2100.0,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-009",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "INV-20260009",
+  "po_number": "PO-90426",
+  "invoice_date": "2026-09-14",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 1,
+    "unit_price": 210.0,
+    "amount": 210.0
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 3,
+    "unit_price": 31.0,
+    "amount": 93.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 6,
+    "unit_price": 45.0,
+    "amount": 270.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   }
+  ],
+  "stated_total": 595.75,
+  "calculated_total": 595.75,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-010",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260010",
+  "po_number": "PO-41832",
+  "invoice_date": "2026-10-30",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 5,
+    "unit_price": 64.5,
+    "amount": 322.5
+   }
+  ],
+  "stated_total": 367.5,
+  "calculated_total": 367.5,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-011",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260011",
+  "po_number": "PO-10966",
+  "invoice_date": "2026-10-05",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 4,
+    "unit_price": 210.0,
+    "amount": 840.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 3,
+    "unit_price": 420.0,
+    "amount": 1260.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   }
+  ],
+  "stated_total": 2145.0,
+  "calculated_total": 2145.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-012",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "INV-20260012",
+  "po_number": "PO-23564",
+  "invoice_date": "2026-09-08",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 3,
+    "unit_price": 64.5,
+    "amount": 193.5
+   }
+  ],
+  "stated_total": 214.0,
+  "calculated_total": 193.5,
+  "conflict_detected": true,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-013",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260013",
+  "po_number": null,
+  "invoice_date": "2026-10-20",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 4,
+    "unit_price": 31.0,
+    "amount": 124.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 6,
+    "unit_price": 22.75,
+    "amount": 136.5
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 5,
+    "unit_price": 64.5,
+    "amount": 322.5
+   }
+  ],
+  "stated_total": 583.0,
+  "calculated_total": 583.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-014",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260014",
+  "po_number": "PO-47217",
+  "invoice_date": "2026-10-08",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 2,
+    "unit_price": 45.0,
+    "amount": 90.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 2,
+    "unit_price": 22.75,
+    "amount": 45.5
+   }
+  ],
+  "stated_total": 150.5,
+  "calculated_total": 135.5,
+  "conflict_detected": true,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-015",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "INV-20260015",
+  "po_number": "PO-13322",
+  "invoice_date": "2026-10-25",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 2,
+    "unit_price": 39.0,
+    "amount": 78.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 1,
+    "unit_price": 189.0,
+    "amount": 189.0
+   }
+  ],
+  "stated_total": 267.0,
+  "calculated_total": 267.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-016",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260016",
+  "po_number": null,
+  "invoice_date": "2026-10-28",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 1,
+    "unit_price": 31.0,
+    "amount": 31.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 2,
+    "unit_price": 39.0,
+    "amount": 78.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 3,
+    "unit_price": 79.9,
+    "amount": 239.7
+   }
+  ],
+  "stated_total": 348.7,
+  "calculated_total": 348.7,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-017",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "R-20260017",
+  "po_number": "PO-62933",
+  "invoice_date": "2026-10-04",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 3,
+    "unit_price": 189.0,
+    "amount": 567.0
+   }
+  ],
+  "stated_total": 567.0,
+  "calculated_total": 567.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-018",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260018",
+  "po_number": "PO-72605",
+  "invoice_date": "2026-10-21",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 3,
+    "unit_price": 45.0,
+    "amount": 135.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 6,
+    "unit_price": 420.0,
+    "amount": 2520.0
+   }
+  ],
+  "stated_total": 2655.0,
+  "calculated_total": 2655.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-019",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260019",
+  "po_number": null,
+  "invoice_date": "2026-11-11",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 6,
+    "unit_price": 420.0,
+    "amount": 2520.0
+   }
+  ],
+  "stated_total": 2520.0,
+  "calculated_total": 2520.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-020",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260020",
+  "po_number": null,
+  "invoice_date": "2026-10-09",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 3,
+    "unit_price": 22.75,
+    "amount": 68.25
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 4,
+    "unit_price": 120.0,
+    "amount": 480.0
+   }
+  ],
+  "stated_total": 593.25,
+  "calculated_total": 593.25,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-021",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260021",
+  "po_number": "PO-78544",
+  "invoice_date": "2026-09-23",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 3,
+    "unit_price": 45.0,
+    "amount": 135.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 5,
+    "unit_price": 210.0,
+    "amount": 1050.0
+   }
+  ],
+  "stated_total": 1504.6,
+  "calculated_total": 1504.6,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-022",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "IN-20260022",
+  "po_number": "PO-46349",
+  "invoice_date": "2026-10-21",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 3,
+    "unit_price": 189.0,
+    "amount": 567.0
+   }
+  ],
+  "stated_total": 567.0,
+  "calculated_total": 567.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-023",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260023",
+  "po_number": null,
+  "invoice_date": "2026-11-08",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Catering tray",
+    "quantity": 6,
+    "unit_price": 120.0,
+    "amount": 720.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   }
+  ],
+  "stated_total": 1039.6,
+  "calculated_total": 1039.6,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-024",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "INV-20260024",
+  "po_number": "PO-59156",
+  "invoice_date": "2026-11-05",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 3,
+    "unit_price": 420.0,
+    "amount": 1260.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 5,
+    "unit_price": 189.0,
+    "amount": 945.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   }
+  ],
+  "stated_total": 2262.75,
+  "calculated_total": 2272.75,
+  "conflict_detected": true,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-025",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "IN-20260025",
+  "po_number": null,
+  "invoice_date": "2026-10-07",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 3,
+    "unit_price": 420.0,
+    "amount": 1260.0
+   }
+  ],
+  "stated_total": 1260.0,
+  "calculated_total": 1260.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-026",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "R-20260026",
+  "po_number": "PO-66705",
+  "invoice_date": "2026-11-07",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 1,
+    "unit_price": 39.0,
+    "amount": 39.0
+   }
+  ],
+  "stated_total": 39.0,
+  "calculated_total": 39.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-027",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260027",
+  "po_number": "PO-59130",
+  "invoice_date": "2026-09-06",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   }
+  ],
+  "stated_total": 801.0,
+  "calculated_total": 801.0,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-028",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "IN-20260028",
+  "po_number": "PO-99660",
+  "invoice_date": "2026-09-13",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Catering tray",
+    "quantity": 4,
+    "unit_price": 120.0,
+    "amount": 480.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 4,
+    "unit_price": 420.0,
+    "amount": 1680.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 1,
+    "unit_price": 79.9,
+    "amount": 79.9
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 6,
+    "unit_price": 189.0,
+    "amount": 1134.0
+   }
+  ],
+  "stated_total": 3373.9,
+  "calculated_total": 3373.9,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-029",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260029",
+  "po_number": "PO-31973",
+  "invoice_date": "2026-10-19",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   }
+  ],
+  "stated_total": 22.75,
+  "calculated_total": 22.75,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-030",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260030",
+  "po_number": null,
+  "invoice_date": "2026-11-12",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 3,
+    "unit_price": 64.5,
+    "amount": 193.5
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 4,
+    "unit_price": 45.0,
+    "amount": 180.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   }
+  ],
+  "stated_total": 693.1,
+  "calculated_total": 693.1,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-031",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "IN-20260031",
+  "po_number": null,
+  "invoice_date": "2026-11-02",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 5,
+    "unit_price": 45.0,
+    "amount": 225.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 6,
+    "unit_price": 64.5,
+    "amount": 387.0
+   }
+  ],
+  "stated_total": 612.0,
+  "calculated_total": 612.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-032",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260032",
+  "po_number": "PO-40072",
+  "invoice_date": "2026-10-17",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 2,
+    "unit_price": 39.0,
+    "amount": 78.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 3,
+    "unit_price": 120.0,
+    "amount": 360.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 5,
+    "unit_price": 189.0,
+    "amount": 945.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 3,
+    "unit_price": 210.0,
+    "amount": 630.0
+   }
+  ],
+  "stated_total": 2013.0,
+  "calculated_total": 2013.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-033",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "INV-20260033",
+  "po_number": null,
+  "invoice_date": "2026-09-05",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 1,
+    "unit_price": 189.0,
+    "amount": 189.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 4,
+    "unit_price": 120.0,
+    "amount": 480.0
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 2,
+    "unit_price": 31.0,
+    "amount": 62.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   }
+  ],
+  "stated_total": 1050.6,
+  "calculated_total": 1050.6,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-034",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "IN-20260034",
+  "po_number": "PO-40020",
+  "invoice_date": "2026-10-16",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 3,
+    "unit_price": 31.0,
+    "amount": 93.0
+   }
+  ],
+  "stated_total": 108.0,
+  "calculated_total": 93.0,
+  "conflict_detected": true,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-035",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260035",
+  "po_number": "PO-75941",
+  "invoice_date": "2026-10-20",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 5,
+    "unit_price": 189.0,
+    "amount": 945.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 6,
+    "unit_price": 39.0,
+    "amount": 234.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 5,
+    "unit_price": 22.75,
+    "amount": 113.75
+   }
+  ],
+  "stated_total": 1292.75,
+  "calculated_total": 1292.75,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-036",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "INV-20260036",
+  "po_number": null,
+  "invoice_date": "2026-11-02",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 3,
+    "unit_price": 210.0,
+    "amount": 630.0
+   }
+  ],
+  "stated_total": 630.0,
+  "calculated_total": 630.0,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-037",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "IN-20260037",
+  "po_number": "PO-51517",
+  "invoice_date": "2026-10-24",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 5,
+    "unit_price": 210.0,
+    "amount": 1050.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 2,
+    "unit_price": 120.0,
+    "amount": 240.0
+   }
+  ],
+  "stated_total": 1335.0,
+  "calculated_total": 1335.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-038",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260038",
+  "po_number": "PO-88810",
+  "invoice_date": "2026-09-05",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 1,
+    "unit_price": 31.0,
+    "amount": 31.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 2,
+    "unit_price": 79.9,
+    "amount": 159.8
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   }
+  ],
+  "stated_total": 235.8,
+  "calculated_total": 235.8,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-039",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "INV-20260039",
+  "po_number": "PO-31978",
+  "invoice_date": "2026-11-03",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 5,
+    "unit_price": 64.5,
+    "amount": 322.5
+   }
+  ],
+  "stated_total": 322.5,
+  "calculated_total": 322.5,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-040",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "IN-20260040",
+  "po_number": "PO-29117",
+  "invoice_date": "2026-11-08",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 4,
+    "unit_price": 22.75,
+    "amount": 91.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 3,
+    "unit_price": 420.0,
+    "amount": 1260.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 3,
+    "unit_price": 64.5,
+    "amount": 193.5
+   }
+  ],
+  "stated_total": 1664.5,
+  "calculated_total": 1664.5,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-041",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "R-20260041",
+  "po_number": null,
+  "invoice_date": "2026-09-09",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 2,
+    "unit_price": 189.0,
+    "amount": 378.0
+   }
+  ],
+  "stated_total": 534.0,
+  "calculated_total": 534.0,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-042",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260042",
+  "po_number": "PO-20732",
+  "invoice_date": "2026-10-18",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 1,
+    "unit_price": 39.0,
+    "amount": 39.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   }
+  ],
+  "stated_total": 159.0,
+  "calculated_total": 159.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-043",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260043",
+  "po_number": "PO-92901",
+  "invoice_date": "2026-09-14",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 6,
+    "unit_price": 79.9,
+    "amount": 479.4
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 3,
+    "unit_price": 45.0,
+    "amount": 135.0
+   }
+  ],
+  "stated_total": 614.4,
+  "calculated_total": 614.4,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-044",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "R-20260044",
+  "po_number": "PO-15346",
+  "invoice_date": "2026-09-28",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 6,
+    "unit_price": 189.0,
+    "amount": 1134.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 1,
+    "unit_price": 79.9,
+    "amount": 79.9
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   }
+  ],
+  "stated_total": 1369.9,
+  "calculated_total": 1369.9,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-045",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "INV-20260045",
+  "po_number": "PO-79334",
+  "invoice_date": "2026-09-21",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   }
+  ],
+  "stated_total": 258.0,
+  "calculated_total": 258.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-046",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260046",
+  "po_number": "PO-47508",
+  "invoice_date": "2026-09-02",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 6,
+    "unit_price": 64.5,
+    "amount": 387.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 1,
+    "unit_price": 210.0,
+    "amount": 210.0
+   }
+  ],
+  "stated_total": 1037.5,
+  "calculated_total": 1017.0,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-047",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260047",
+  "po_number": "PO-12088",
+  "invoice_date": "2026-10-02",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 3,
+    "unit_price": 79.9,
+    "amount": 239.7
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 1,
+    "unit_price": 31.0,
+    "amount": 31.0
+   }
+  ],
+  "stated_total": 270.7,
+  "calculated_total": 270.7,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-048",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "INV-20260048",
+  "po_number": "PO-74272",
+  "invoice_date": "2026-10-29",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 2,
+    "unit_price": 79.9,
+    "amount": 159.8
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 5,
+    "unit_price": 22.75,
+    "amount": 113.75
+   }
+  ],
+  "stated_total": 294.05,
+  "calculated_total": 273.55,
+  "conflict_detected": true,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-049",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260049",
+  "po_number": null,
+  "invoice_date": "2026-10-21",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 6,
+    "unit_price": 31.0,
+    "amount": 186.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 3,
+    "unit_price": 189.0,
+    "amount": 567.0
+   }
+  ],
+  "stated_total": 1163.0,
+  "calculated_total": 1173.0,
+  "conflict_detected": true,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-050",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260050",
+  "po_number": "PO-95392",
+  "invoice_date": "2026-09-09",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 5,
+    "unit_price": 420.0,
+    "amount": 2100.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 1,
+    "unit_price": 39.0,
+    "amount": 39.0
+   }
+  ],
+  "stated_total": 2139.0,
+  "calculated_total": 2139.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-051",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "INV-20260051",
+  "po_number": null,
+  "invoice_date": "2026-10-18",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 2,
+    "unit_price": 210.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 6,
+    "unit_price": 420.0,
+    "amount": 2520.0
+   }
+  ],
+  "stated_total": 2940.0,
+  "calculated_total": 2940.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-052",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260052",
+  "po_number": "PO-84998",
+  "invoice_date": "2026-10-27",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 5,
+    "unit_price": 22.75,
+    "amount": 113.75
+   }
+  ],
+  "stated_total": 113.75,
+  "calculated_total": 113.75,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-053",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260053",
+  "po_number": "PO-22249",
+  "invoice_date": "2026-10-04",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   }
+  ],
+  "stated_total": 756.0,
+  "calculated_total": 756.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-054",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "INV-20260054",
+  "po_number": "PO-46399",
+  "invoice_date": "2026-09-19",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 2,
+    "unit_price": 31.0,
+    "amount": 62.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   }
+  ],
+  "stated_total": 440.0,
+  "calculated_total": 440.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-055",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "IN-20260055",
+  "po_number": "PO-74967",
+  "invoice_date": "2026-10-06",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 1,
+    "unit_price": 210.0,
+    "amount": 210.0
+   }
+  ],
+  "stated_total": 210.0,
+  "calculated_total": 210.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-056",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "R-20260056",
+  "po_number": "PO-35703",
+  "invoice_date": "2026-09-08",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 2,
+    "unit_price": 64.5,
+    "amount": 129.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 6,
+    "unit_price": 189.0,
+    "amount": 1134.0
+   }
+  ],
+  "stated_total": 1253.0,
+  "calculated_total": 1263.0,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-057",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "INV-20260057",
+  "po_number": null,
+  "invoice_date": "2026-11-01",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 3,
+    "unit_price": 31.0,
+    "amount": 93.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   }
+  ],
+  "stated_total": 351.0,
+  "calculated_total": 351.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-058",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260058",
+  "po_number": "PO-40231",
+  "invoice_date": "2026-11-03",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 6,
+    "unit_price": 22.75,
+    "amount": 136.5
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 2,
+    "unit_price": 210.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 4,
+    "unit_price": 120.0,
+    "amount": 480.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 3,
+    "unit_price": 45.0,
+    "amount": 135.0
+   }
+  ],
+  "stated_total": 1171.5,
+  "calculated_total": 1171.5,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-059",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "R-20260059",
+  "po_number": null,
+  "invoice_date": "2026-10-29",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 5,
+    "unit_price": 39.0,
+    "amount": 195.0
+   }
+  ],
+  "stated_total": 195.0,
+  "calculated_total": 195.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-060",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "INV-20260060",
+  "po_number": null,
+  "invoice_date": "2026-09-23",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 6,
+    "unit_price": 22.75,
+    "amount": 136.5
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 5,
+    "unit_price": 120.0,
+    "amount": 600.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 1,
+    "unit_price": 189.0,
+    "amount": 189.0
+   }
+  ],
+  "stated_total": 1081.5,
+  "calculated_total": 1081.5,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-061",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260061",
+  "po_number": "PO-11724",
+  "invoice_date": "2026-11-10",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   }
+  ],
+  "stated_total": 110.0,
+  "calculated_total": 120.0,
+  "conflict_detected": true,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-062",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260062",
+  "po_number": "PO-60077",
+  "invoice_date": "2026-10-02",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 3,
+    "unit_price": 45.0,
+    "amount": 135.0
+   }
+  ],
+  "stated_total": 135.0,
+  "calculated_total": 135.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-063",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260063",
+  "po_number": null,
+  "invoice_date": "2026-10-19",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 6,
+    "unit_price": 31.0,
+    "amount": 186.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   }
+  ],
+  "stated_total": 466.75,
+  "calculated_total": 466.75,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-064",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260064",
+  "po_number": "PO-46586",
+  "invoice_date": "2026-11-13",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 2,
+    "unit_price": 210.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 6,
+    "unit_price": 45.0,
+    "amount": 270.0
+   }
+  ],
+  "stated_total": 690.0,
+  "calculated_total": 690.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-065",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260065",
+  "po_number": "PO-98701",
+  "invoice_date": "2026-10-16",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 3,
+    "unit_price": 31.0,
+    "amount": 93.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   }
+  ],
+  "stated_total": 669.0,
+  "calculated_total": 669.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-066",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260066",
+  "po_number": "PO-96760",
+  "invoice_date": "2026-09-09",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 2,
+    "unit_price": 79.9,
+    "amount": 159.8
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 4,
+    "unit_price": 210.0,
+    "amount": 840.0
+   }
+  ],
+  "stated_total": 1022.55,
+  "calculated_total": 1022.55,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-067",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260067",
+  "po_number": "PO-77737",
+  "invoice_date": "2026-10-18",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   }
+  ],
+  "stated_total": 756.0,
+  "calculated_total": 756.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-068",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260068",
+  "po_number": null,
+  "invoice_date": "2026-10-16",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   }
+  ],
+  "stated_total": 258.0,
+  "calculated_total": 258.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-069",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "INV-20260069",
+  "po_number": "PO-30889",
+  "invoice_date": "2026-09-17",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 5,
+    "unit_price": 79.9,
+    "amount": 399.5
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 3,
+    "unit_price": 39.0,
+    "amount": 117.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   }
+  ],
+  "stated_total": 959.25,
+  "calculated_total": 959.25,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-070",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260070",
+  "po_number": "PO-22729",
+  "invoice_date": "2026-10-09",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   }
+  ],
+  "stated_total": 756.0,
+  "calculated_total": 756.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-071",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260071",
+  "po_number": "PO-47624",
+  "invoice_date": "2026-09-22",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 2,
+    "unit_price": 210.0,
+    "amount": 420.0
+   }
+  ],
+  "stated_total": 420.0,
+  "calculated_total": 420.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-072",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "INV-20260072",
+  "po_number": "PO-67686",
+  "invoice_date": "2026-10-14",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 6,
+    "unit_price": 189.0,
+    "amount": 1134.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 4,
+    "unit_price": 45.0,
+    "amount": 180.0
+   }
+  ],
+  "stated_total": 1314.0,
+  "calculated_total": 1314.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-073",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260073",
+  "po_number": "PO-90158",
+  "invoice_date": "2026-09-05",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   }
+  ],
+  "stated_total": 378.0,
+  "calculated_total": 378.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-074",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "R-20260074",
+  "po_number": "PO-73236",
+  "invoice_date": "2026-09-15",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 6,
+    "unit_price": 79.9,
+    "amount": 479.4
+   }
+  ],
+  "stated_total": 479.4,
+  "calculated_total": 479.4,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-075",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260075",
+  "po_number": null,
+  "invoice_date": "2026-11-01",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   }
+  ],
+  "stated_total": 156.0,
+  "calculated_total": 156.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-076",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "IN-20260076",
+  "po_number": "PO-16545",
+  "invoice_date": "2026-10-06",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Pallet delivery",
+    "quantity": 4,
+    "unit_price": 210.0,
+    "amount": 840.0
+   }
+  ],
+  "stated_total": 860.5,
+  "calculated_total": 840.0,
+  "conflict_detected": true,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-077",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260077",
+  "po_number": "PO-23752",
+  "invoice_date": "2026-10-06",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 2,
+    "unit_price": 31.0,
+    "amount": 62.0
+   }
+  ],
+  "stated_total": 1394.0,
+  "calculated_total": 1394.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60"
+ },
+ {
+  "doc_id": "DOC-078",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "INV-20260078",
+  "po_number": "PO-44614",
+  "invoice_date": "2026-10-27",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 1,
+    "unit_price": 39.0,
+    "amount": 39.0
+   }
+  ],
+  "stated_total": 39.0,
+  "calculated_total": 39.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-079",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "IN-20260079",
+  "po_number": "PO-48276",
+  "invoice_date": "2026-09-16",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 6,
+    "unit_price": 45.0,
+    "amount": 270.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 4,
+    "unit_price": 22.75,
+    "amount": 91.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 3,
+    "unit_price": 210.0,
+    "amount": 630.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 2,
+    "unit_price": 64.5,
+    "amount": 129.0
+   }
+  ],
+  "stated_total": 1120.0,
+  "calculated_total": 1120.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-080",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "R-20260080",
+  "po_number": null,
+  "invoice_date": "2026-10-19",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 2,
+    "unit_price": 189.0,
+    "amount": 378.0
+   }
+  ],
+  "stated_total": 378.0,
+  "calculated_total": 378.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-081",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260081",
+  "po_number": "PO-63780",
+  "invoice_date": "2026-09-25",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 4,
+    "unit_price": 31.0,
+    "amount": 124.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 3,
+    "unit_price": 64.5,
+    "amount": 193.5
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   }
+  ],
+  "stated_total": 593.5,
+  "calculated_total": 593.5,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-082",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "IN-20260082",
+  "po_number": null,
+  "invoice_date": "2026-09-15",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 1,
+    "unit_price": 22.75,
+    "amount": 22.75
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 5,
+    "unit_price": 420.0,
+    "amount": 2100.0
+   }
+  ],
+  "stated_total": 2143.25,
+  "calculated_total": 2122.75,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-083",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "R-20260083",
+  "po_number": null,
+  "invoice_date": "2026-10-25",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 4,
+    "unit_price": 189.0,
+    "amount": 756.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 3,
+    "unit_price": 120.0,
+    "amount": 360.0
+   }
+  ],
+  "stated_total": 1106.0,
+  "calculated_total": 1116.0,
+  "conflict_detected": true,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-084",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260084",
+  "po_number": null,
+  "invoice_date": "2026-10-19",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 2,
+    "unit_price": 31.0,
+    "amount": 62.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 6,
+    "unit_price": 45.0,
+    "amount": 270.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 3,
+    "unit_price": 39.0,
+    "amount": 117.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   }
+  ],
+  "stated_total": 884.0,
+  "calculated_total": 869.0,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-085",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "IN-20260085",
+  "po_number": "PO-20887",
+  "invoice_date": "2026-10-14",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 2,
+    "unit_price": 420.0,
+    "amount": 840.0
+   }
+  ],
+  "stated_total": 840.0,
+  "calculated_total": 840.0,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-086",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260086",
+  "po_number": "PO-16036",
+  "invoice_date": "2026-10-27",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Laptop stand",
+    "quantity": 4,
+    "unit_price": 39.0,
+    "amount": 156.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 5,
+    "unit_price": 45.0,
+    "amount": 225.0
+   }
+  ],
+  "stated_total": 700.6,
+  "calculated_total": 700.6,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-087",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "INV-20260087",
+  "po_number": "PO-96762",
+  "invoice_date": "2026-10-08",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 2,
+    "unit_price": 64.5,
+    "amount": 129.0
+   },
+   {
+    "description": "Standing desk",
+    "quantity": 5,
+    "unit_price": 420.0,
+    "amount": 2100.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 1,
+    "unit_price": 39.0,
+    "amount": 39.0
+   }
+  ],
+  "stated_total": 2268.0,
+  "calculated_total": 2268.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-088",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "IN-20260088",
+  "po_number": "PO-81108",
+  "invoice_date": "2026-11-03",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Monitor arm",
+    "quantity": 4,
+    "unit_price": 79.9,
+    "amount": 319.6
+   }
+  ],
+  "stated_total": 319.6,
+  "calculated_total": 319.6,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-089",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "R-20260089",
+  "po_number": null,
+  "invoice_date": "2026-10-29",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 5,
+    "unit_price": 420.0,
+    "amount": 2100.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 3,
+    "unit_price": 79.9,
+    "amount": 239.7
+   }
+  ],
+  "stated_total": 2339.7,
+  "calculated_total": 2339.7,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-090",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260090",
+  "po_number": "PO-66784",
+  "invoice_date": "2026-09-11",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 4,
+    "unit_price": 45.0,
+    "amount": 180.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 3,
+    "unit_price": 210.0,
+    "amount": 630.0
+   }
+  ],
+  "stated_total": 810.0,
+  "calculated_total": 810.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-091",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260091",
+  "po_number": null,
+  "invoice_date": "2026-10-30",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 1,
+    "unit_price": 420.0,
+    "amount": 420.0
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 5,
+    "unit_price": 189.0,
+    "amount": 945.0
+   }
+  ],
+  "stated_total": 1365.0,
+  "calculated_total": 1365.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-092",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "R-20260092",
+  "po_number": null,
+  "invoice_date": "2026-11-03",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 5,
+    "unit_price": 189.0,
+    "amount": 945.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 3,
+    "unit_price": 210.0,
+    "amount": 630.0
+   },
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 4,
+    "unit_price": 31.0,
+    "amount": 124.0
+   }
+  ],
+  "stated_total": 1699.0,
+  "calculated_total": 1699.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-093",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "INV-20260093",
+  "po_number": "PO-91692",
+  "invoice_date": "2026-11-11",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Coffee beans 1kg",
+    "quantity": 4,
+    "unit_price": 31.0,
+    "amount": 124.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 6,
+    "unit_price": 45.0,
+    "amount": 270.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 2,
+    "unit_price": 39.0,
+    "amount": 78.0
+   },
+   {
+    "description": "Monitor arm",
+    "quantity": 2,
+    "unit_price": 79.9,
+    "amount": 159.8
+   }
+  ],
+  "stated_total": 631.8,
+  "calculated_total": 631.8,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-094",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "IN-20260094",
+  "po_number": "PO-61425",
+  "invoice_date": "2026-09-14",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 2,
+    "unit_price": 189.0,
+    "amount": 378.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 4,
+    "unit_price": 64.5,
+    "amount": 258.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 5,
+    "unit_price": 22.75,
+    "amount": 113.75
+   }
+  ],
+  "stated_total": 749.75,
+  "calculated_total": 749.75,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-095",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260095",
+  "po_number": "PO-81256",
+  "invoice_date": "2026-09-23",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 5,
+    "unit_price": 64.5,
+    "amount": 322.5
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Laptop stand",
+    "quantity": 5,
+    "unit_price": 39.0,
+    "amount": 195.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 5,
+    "unit_price": 22.75,
+    "amount": 113.75
+   }
+  ],
+  "stated_total": 676.25,
+  "calculated_total": 676.25,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-096",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260096",
+  "po_number": "PO-32214",
+  "invoice_date": "2026-09-25",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Toner cartridge",
+    "quantity": 3,
+    "unit_price": 64.5,
+    "amount": 193.5
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 4,
+    "unit_price": 22.75,
+    "amount": 91.0
+   },
+   {
+    "description": "Catering tray",
+    "quantity": 1,
+    "unit_price": 120.0,
+    "amount": 120.0
+   },
+   {
+    "description": "Pallet delivery",
+    "quantity": 6,
+    "unit_price": 210.0,
+    "amount": 1260.0
+   }
+  ],
+  "stated_total": 1685.0,
+  "calculated_total": 1664.5,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt"
+ },
+ {
+  "doc_id": "DOC-097",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260097",
+  "po_number": "PO-30347",
+  "invoice_date": "2026-09-25",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Ergonomic chair",
+    "quantity": 1,
+    "unit_price": 189.0,
+    "amount": 189.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 6,
+    "unit_price": 64.5,
+    "amount": 387.0
+   },
+   {
+    "description": "Printer paper box",
+    "quantity": 2,
+    "unit_price": 22.75,
+    "amount": 45.5
+   }
+  ],
+  "stated_total": 621.5,
+  "calculated_total": 621.5,
+  "conflict_detected": false,
+  "payment_terms": "net_15"
+ },
+ {
+  "doc_id": "DOC-098",
+  "layout": "receipt",
+  "document_type": "receipt",
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260098",
+  "po_number": null,
+  "invoice_date": "2026-09-01",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Standing desk",
+    "quantity": 6,
+    "unit_price": 420.0,
+    "amount": 2520.0
+   },
+   {
+    "description": "Cleaning service (hour)",
+    "quantity": 1,
+    "unit_price": 45.0,
+    "amount": 45.0
+   },
+   {
+    "description": "Toner cartridge",
+    "quantity": 6,
+    "unit_price": 64.5,
+    "amount": 387.0
+   }
+  ],
+  "stated_total": 2952.0,
+  "calculated_total": 2952.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear"
+ },
+ {
+  "doc_id": "DOC-099",
+  "layout": "table",
+  "document_type": "invoice",
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "INV-20260099",
+  "po_number": null,
+  "invoice_date": "2026-10-31",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Printer paper box",
+    "quantity": 5,
+    "unit_price": 22.75,
+    "amount": 113.75
+   },
+   {
+    "description": "Ergonomic chair",
+    "quantity": 3,
+    "unit_price": 189.0,
+    "amount": 567.0
+   }
+  ],
+  "stated_total": 680.75,
+  "calculated_total": 680.75,
+  "conflict_detected": false,
+  "payment_terms": "net_30"
+ },
+ {
+  "doc_id": "DOC-100",
+  "layout": "email",
+  "document_type": "invoice",
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260100",
+  "po_number": "PO-89319",
+  "invoice_date": "2026-10-07",
+  "currency": "USD",
+  "line_items": [
+   {
+    "description": "Catering tray",
+    "quantity": 3,
+    "unit_price": 120.0,
+    "amount": 360.0
+   }
+  ],
+  "stated_total": 360.0,
+  "calculated_total": 360.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt"
+ }
+]

@@ -1,0 +1,10 @@
+From: billing@sharon.example
+Subject: Invoice IN-20260016
+
+Hi team,
+
+Thanks again for the order on October 28th, 2026. As discussed we're billing you for 1 x coffee beans 1kg at $31.00 each, 2 x laptop stand at $39.00 each, 3 x monitor arm at $79.90 each.
+That comes to $348.70 in total. Payable on receipt.
+
+Best,
+Accounts, Sharon Catering

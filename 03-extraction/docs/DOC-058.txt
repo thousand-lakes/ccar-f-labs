@@ -1,0 +1,10 @@
+From: billing@negev.example
+Subject: Invoice IN-20260058
+
+Hi team,
+
+Thanks again for the order on November 3rd, 2026. As discussed we're billing you for 6 x printer paper box at $22.75 each, 2 x pallet delivery at $210.00 each, 4 x catering tray at $120.00 each, 3 x cleaning service (hour) at $45.00 each. Your PO was PO-40231.
+That comes to $1,171.50 in total. Payment due within 15 days.
+
+Best,
+Accounts, Negev Coffee Roasters

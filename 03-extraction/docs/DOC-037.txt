@@ -1,0 +1,10 @@
+From: billing@carmel.example
+Subject: Invoice IN-20260037
+
+Hi team,
+
+Thanks again for the order on October 24th, 2026. As discussed we're billing you for 1 x cleaning service (hour) at $45.00 each, 5 x pallet delivery at $210.00 each, 2 x catering tray at $120.00 each. Your PO was PO-51517.
+That comes to $1,335.00 in total. 60 days to pay.
+
+Best,
+Accounts, Carmel Print House

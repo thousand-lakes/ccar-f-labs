@@ -1,0 +1,10 @@
+From: billing@negev.example
+Subject: Invoice IN-20260004
+
+Hi team,
+
+Thanks again for the order on October 21st, 2026. As discussed we're billing you for 5 x toner cartridge at $64.50 each.
+That comes to $337.50 in total. Payable on receipt.
+
+Best,
+Accounts, Negev Coffee Roasters

@@ -1,0 +1,12 @@
+KINNERET LOGISTICS
+INVOICE INV-20260078
+Date: 2026-10-27
+PO number: PO-44614
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Laptop stand               |   1 |    39.00 |     39.00 |
+
+TOTAL DUE (USD): 39.00
+Terms: Due on receipt

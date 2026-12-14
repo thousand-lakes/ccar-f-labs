@@ -1,0 +1,10 @@
+From: billing@sharon.example
+Subject: Invoice IN-20260019
+
+Hi team,
+
+Thanks again for the order on November 11th, 2026. As discussed we're billing you for 6 x standing desk at $420.00 each.
+That comes to $2,520.00 in total. Payment whenever is convenient for you.
+
+Best,
+Accounts, Sharon Catering

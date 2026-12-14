@@ -1,0 +1,15 @@
+GALIL OFFICE SUPPLY
+INVOICE INV-20260033
+Date: 2026-09-05
+PO number: see attached master agreement
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Ergonomic chair            |   1 |   189.00 |    189.00 |
+| Catering tray              |   4 |   120.00 |    480.00 |
+| Coffee beans 1kg           |   2 |    31.00 |     62.00 |
+| Monitor arm                |   4 |    79.90 |    319.60 |
+
+TOTAL DUE (USD): 1050.60
+Terms: Net 15

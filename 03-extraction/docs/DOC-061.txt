@@ -1,0 +1,10 @@
+From: billing@sharon.example
+Subject: Invoice IN-20260061
+
+Hi team,
+
+Thanks again for the order on November 10th, 2026. As discussed we're billing you for 1 x catering tray at $120.00 each. Your PO was PO-11724.
+That comes to $110.00 in total. Please pay within 30 days.
+
+Best,
+Accounts, Sharon Catering

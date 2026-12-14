@@ -1,0 +1,10 @@
+From: billing@northwind.example
+Subject: Invoice IN-20260043
+
+Hi team,
+
+Thanks again for the order on September 14th, 2026. As discussed we're billing you for 6 x monitor arm at $79.90 each, 3 x cleaning service (hour) at $45.00 each. Your PO was PO-92901.
+That comes to $614.40 in total. Please pay within 30 days.
+
+Best,
+Accounts, Northwind Furniture

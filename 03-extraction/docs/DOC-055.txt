@@ -1,0 +1,10 @@
+From: billing@blue.example
+Subject: Invoice IN-20260055
+
+Hi team,
+
+Thanks again for the order on October 6th, 2026. As discussed we're billing you for 1 x pallet delivery at $210.00 each. Your PO was PO-74967.
+That comes to $210.00 in total. Please pay within 30 days.
+
+Best,
+Accounts, Blue Harbor IT

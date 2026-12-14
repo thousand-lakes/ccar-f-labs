@@ -1,0 +1,10 @@
+From: billing@blue.example
+Subject: Invoice IN-20260034
+
+Hi team,
+
+Thanks again for the order on October 16th, 2026. As discussed we're billing you for 3 x coffee beans 1kg at $31.00 each. Your PO was PO-40020.
+That comes to $108.00 in total. Payment due within 15 days.
+
+Best,
+Accounts, Blue Harbor IT

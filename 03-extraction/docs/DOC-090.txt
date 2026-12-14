@@ -1,0 +1,13 @@
+JAFFA CLEANING CO.
+INVOICE INV-20260090
+Date: 2026-09-11
+PO number: PO-66784
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Cleaning service (hour)    |   4 |    45.00 |    180.00 |
+| Pallet delivery            |   3 |   210.00 |    630.00 |
+
+TOTAL DUE (USD): 810.00
+Terms: Due on receipt

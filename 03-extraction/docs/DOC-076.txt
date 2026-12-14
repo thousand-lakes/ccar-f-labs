@@ -1,0 +1,10 @@
+From: billing@kinneret.example
+Subject: Invoice IN-20260076
+
+Hi team,
+
+Thanks again for the order on October 6th, 2026. As discussed we're billing you for 4 x pallet delivery at $210.00 each. Your PO was PO-16545.
+That comes to $860.50 in total. 60 days to pay.
+
+Best,
+Accounts, Kinneret Logistics

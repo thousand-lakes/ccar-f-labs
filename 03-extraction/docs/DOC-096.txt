@@ -1,0 +1,15 @@
+SHARON CATERING
+INVOICE INV-20260096
+Date: 2026-09-25
+PO number: PO-32214
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Toner cartridge            |   3 |    64.50 |    193.50 |
+| Printer paper box          |   4 |    22.75 |     91.00 |
+| Catering tray              |   1 |   120.00 |    120.00 |
+| Pallet delivery            |   6 |   210.00 |   1260.00 |
+
+TOTAL DUE (USD): 1685.00
+Terms: Due on receipt

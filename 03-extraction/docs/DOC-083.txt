@@ -1,0 +1,10 @@
+*** Northwind Furniture ***
+RECEIPT R-20260083   25/10/26
+--------------------------------
+4 Ergonomic chair    @189.00  756.00
+3 Catering tray      @120.00  360.00
+--------------------------------
+TOTAL USD 1106.00
+
+please pay within 30 days
+Thank you!

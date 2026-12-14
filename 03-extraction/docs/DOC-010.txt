@@ -1,0 +1,10 @@
+From: billing@northwind.example
+Subject: Invoice IN-20260010
+
+Hi team,
+
+Thanks again for the order on October 30th, 2026. As discussed we're billing you for 1 x cleaning service (hour) at $45.00 each, 5 x toner cartridge at $64.50 each. Your PO was PO-41832.
+That comes to $367.50 in total. Payment due within 15 days.
+
+Best,
+Accounts, Northwind Furniture

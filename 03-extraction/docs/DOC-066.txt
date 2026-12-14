@@ -1,0 +1,14 @@
+JAFFA CLEANING CO.
+INVOICE INV-20260066
+Date: 2026-09-09
+PO number: PO-96760
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Monitor arm                |   2 |    79.90 |    159.80 |
+| Printer paper box          |   1 |    22.75 |     22.75 |
+| Pallet delivery            |   4 |   210.00 |    840.00 |
+
+TOTAL DUE (USD): 1022.55
+Terms: Due on receipt

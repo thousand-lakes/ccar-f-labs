@@ -1,0 +1,10 @@
+From: billing@northwind.example
+Subject: Invoice IN-20260046
+
+Hi team,
+
+Thanks again for the order on September 2nd, 2026. As discussed we're billing you for 6 x toner cartridge at $64.50 each, 1 x standing desk at $420.00 each, 1 x pallet delivery at $210.00 each. Your PO was PO-47508.
+That comes to $1,037.50 in total. Payable on receipt.
+
+Best,
+Accounts, Northwind Furniture

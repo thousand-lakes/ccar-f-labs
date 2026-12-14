@@ -1,0 +1,13 @@
+NORTHWIND FURNITURE
+INVOICE INV-20260048
+Date: 2026-10-29
+PO number: PO-74272
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Monitor arm                |   2 |    79.90 |    159.80 |
+| Printer paper box          |   5 |    22.75 |    113.75 |
+
+TOTAL DUE (USD): 294.05
+Terms: Net 60

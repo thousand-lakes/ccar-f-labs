@@ -1,0 +1,14 @@
+NEGEV COFFEE ROASTERS
+INVOICE INV-20260087
+Date: 2026-10-08
+PO number: PO-96762
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Toner cartridge            |   2 |    64.50 |    129.00 |
+| Standing desk              |   5 |   420.00 |   2100.00 |
+| Laptop stand               |   1 |    39.00 |     39.00 |
+
+TOTAL DUE (USD): 2268.00
+Terms: Net 30

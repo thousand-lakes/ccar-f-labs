@@ -1,0 +1,12 @@
+SHARON CATERING
+INVOICE INV-20260075
+Date: 2026-11-01
+PO number: see attached master agreement
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Laptop stand               |   4 |    39.00 |    156.00 |
+
+TOTAL DUE (USD): 156.00
+Terms: Net 60

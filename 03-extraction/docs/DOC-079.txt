@@ -1,0 +1,10 @@
+From: billing@galil.example
+Subject: Invoice IN-20260079
+
+Hi team,
+
+Thanks again for the order on September 16th, 2026. As discussed we're billing you for 6 x cleaning service (hour) at $45.00 each, 4 x printer paper box at $22.75 each, 3 x pallet delivery at $210.00 each, 2 x toner cartridge at $64.50 each. Your PO was PO-48276.
+That comes to $1,120.00 in total. Payment whenever is convenient for you.
+
+Best,
+Accounts, Galil Office Supply

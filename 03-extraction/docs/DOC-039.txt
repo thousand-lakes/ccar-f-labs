@@ -1,0 +1,12 @@
+CARMEL PRINT HOUSE
+INVOICE INV-20260039
+Date: 2026-11-03
+PO number: PO-31978
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Toner cartridge            |   5 |    64.50 |    322.50 |
+
+TOTAL DUE (USD): 322.50
+Terms: Due on receipt

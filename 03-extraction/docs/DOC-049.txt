@@ -1,0 +1,10 @@
+From: billing@negev.example
+Subject: Invoice IN-20260049
+
+Hi team,
+
+Thanks again for the order on October 21st, 2026. As discussed we're billing you for 6 x coffee beans 1kg at $31.00 each, 1 x standing desk at $420.00 each, 3 x ergonomic chair at $189.00 each.
+That comes to $1,163.00 in total. 60 days to pay.
+
+Best,
+Accounts, Negev Coffee Roasters

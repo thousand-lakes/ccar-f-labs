@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "archive-search": {
+      "command": "python3",
+      "args": ["mcp/archive_server.py", "search"]
+    },
+    "archive-docs": {
+      "command": "python3",
+      "args": ["mcp/archive_server.py", "docs"]
+    }
+  }
+}

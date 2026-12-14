@@ -1,0 +1,10 @@
+From: billing@galil.example
+Subject: Invoice IN-20260085
+
+Hi team,
+
+Thanks again for the order on October 14th, 2026. As discussed we're billing you for 2 x standing desk at $420.00 each. Your PO was PO-20887.
+That comes to $840.00 in total. Payment due within 15 days.
+
+Best,
+Accounts, Galil Office Supply

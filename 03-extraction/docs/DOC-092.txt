@@ -1,0 +1,11 @@
+*** Northwind Furniture ***
+RECEIPT R-20260092   03/11/26
+--------------------------------
+5 Ergonomic chair    @189.00  945.00
+3 Pallet delivery    @210.00  630.00
+4 Coffee beans 1kg   @31.00  124.00
+--------------------------------
+TOTAL USD 1699.00
+
+Payment whenever is convenient for you
+Thank you!

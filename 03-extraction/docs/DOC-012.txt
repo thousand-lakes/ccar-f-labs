@@ -1,0 +1,12 @@
+BLUE HARBOR IT
+INVOICE INV-20260012
+Date: 2026-09-08
+PO number: PO-23564
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Toner cartridge            |   3 |    64.50 |    193.50 |
+
+TOTAL DUE (USD): 214.00
+Terms: Payment whenever is convenient for you

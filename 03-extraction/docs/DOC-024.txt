@@ -1,0 +1,15 @@
+NORTHWIND FURNITURE
+INVOICE INV-20260024
+Date: 2026-11-05
+PO number: PO-59156
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Standing desk              |   3 |   420.00 |   1260.00 |
+| Cleaning service (hour)    |   1 |    45.00 |     45.00 |
+| Ergonomic chair            |   5 |   189.00 |    945.00 |
+| Printer paper box          |   1 |    22.75 |     22.75 |
+
+TOTAL DUE (USD): 2262.75
+Terms: Net 60

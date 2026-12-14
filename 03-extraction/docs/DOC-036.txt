@@ -1,0 +1,12 @@
+NORTHWIND FURNITURE
+INVOICE INV-20260036
+Date: 2026-11-02
+
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Pallet delivery            |   3 |   210.00 |    630.00 |
+
+TOTAL DUE (USD): 630.00
+Terms: Net 15

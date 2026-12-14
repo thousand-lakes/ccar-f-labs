@@ -1,0 +1,10 @@
+From: billing@jaffa.example
+Subject: Invoice IN-20260082
+
+Hi team,
+
+Thanks again for the order on September 15th, 2026. As discussed we're billing you for 1 x printer paper box at $22.75 each, 5 x standing desk at $420.00 each.
+That comes to $2,143.25 in total. Payable on receipt.
+
+Best,
+Accounts, Jaffa Cleaning Co.

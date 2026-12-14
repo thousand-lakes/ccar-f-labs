@@ -1,0 +1,15 @@
+JAFFA CLEANING CO.
+INVOICE INV-20260084
+Date: 2026-10-19
+PO number: see attached master agreement
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Coffee beans 1kg           |   2 |    31.00 |     62.00 |
+| Cleaning service (hour)    |   6 |    45.00 |    270.00 |
+| Laptop stand               |   3 |    39.00 |    117.00 |
+| Standing desk              |   1 |   420.00 |    420.00 |
+
+TOTAL DUE (USD): 884.00
+Terms: Due on receipt

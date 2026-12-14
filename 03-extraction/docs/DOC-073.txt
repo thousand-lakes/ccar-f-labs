@@ -1,0 +1,10 @@
+From: billing@negev.example
+Subject: Invoice IN-20260073
+
+Hi team,
+
+Thanks again for the order on September 5th, 2026. As discussed we're billing you for 1 x catering tray at $120.00 each, 4 x toner cartridge at $64.50 each. Your PO was PO-90158.
+That comes to $378.00 in total. 60 days to pay.
+
+Best,
+Accounts, Negev Coffee Roasters

@@ -1,0 +1,10 @@
+From: billing@carmel.example
+Subject: Invoice IN-20260028
+
+Hi team,
+
+Thanks again for the order on September 13th, 2026. As discussed we're billing you for 4 x catering tray at $120.00 each, 4 x standing desk at $420.00 each, 1 x monitor arm at $79.90 each, 6 x ergonomic chair at $189.00 each. Your PO was PO-99660.
+That comes to $3,373.90 in total. Please pay within 30 days.
+
+Best,
+Accounts, Carmel Print House

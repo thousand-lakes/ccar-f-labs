@@ -1,0 +1,13 @@
+SHARON CATERING
+INVOICE INV-20260027
+Date: 2026-09-06
+PO number: PO-59130
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Ergonomic chair            |   4 |   189.00 |    756.00 |
+| Cleaning service (hour)    |   1 |    45.00 |     45.00 |
+
+TOTAL DUE (USD): 801.00
+Terms: Net 15

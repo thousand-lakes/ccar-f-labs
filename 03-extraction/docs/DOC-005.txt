@@ -1,0 +1,11 @@
+*** Northwind Furniture ***
+RECEIPT R-20260005   24/09/26
+--------------------------------
+4 Monitor arm        @79.90  319.60
+4 Catering tray      @120.00  480.00
+1 Coffee beans 1kg   @31.00  31.00
+--------------------------------
+TOTAL USD 830.60
+Ref PO-24993
+payable on receipt
+Thank you!

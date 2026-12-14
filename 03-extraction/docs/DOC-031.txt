@@ -1,0 +1,10 @@
+From: billing@blue.example
+Subject: Invoice IN-20260031
+
+Hi team,
+
+Thanks again for the order on November 2nd, 2026. As discussed we're billing you for 5 x cleaning service (hour) at $45.00 each, 6 x toner cartridge at $64.50 each.
+That comes to $612.00 in total. Please pay within 30 days.
+
+Best,
+Accounts, Blue Harbor IT

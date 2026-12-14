@@ -1,0 +1,10 @@
+From: billing@sharon.example
+Subject: Invoice IN-20260070
+
+Hi team,
+
+Thanks again for the order on October 9th, 2026. As discussed we're billing you for 4 x ergonomic chair at $189.00 each. Your PO was PO-22729.
+That comes to $756.00 in total. Payable on receipt.
+
+Best,
+Accounts, Sharon Catering

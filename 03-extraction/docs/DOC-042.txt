@@ -1,0 +1,13 @@
+JAFFA CLEANING CO.
+INVOICE INV-20260042
+Date: 2026-10-18
+PO number: PO-20732
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Laptop stand               |   1 |    39.00 |     39.00 |
+| Catering tray              |   1 |   120.00 |    120.00 |
+
+TOTAL DUE (USD): 159.00
+Terms: Due on receipt

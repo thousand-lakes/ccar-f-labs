@@ -1,0 +1,13 @@
+SHARON CATERING
+INVOICE INV-20260018
+Date: 2026-10-21
+PO number: PO-72605
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Cleaning service (hour)    |   3 |    45.00 |    135.00 |
+| Standing desk              |   6 |   420.00 |   2520.00 |
+
+TOTAL DUE (USD): 2655.00
+Terms: Due on receipt

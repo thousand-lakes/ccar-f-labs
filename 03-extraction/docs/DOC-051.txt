@@ -1,0 +1,13 @@
+KINNERET LOGISTICS
+INVOICE INV-20260051
+Date: 2026-10-18
+
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Pallet delivery            |   2 |   210.00 |    420.00 |
+| Standing desk              |   6 |   420.00 |   2520.00 |
+
+TOTAL DUE (USD): 2940.00
+Terms: Net 30

@@ -1,0 +1,15 @@
+GALIL OFFICE SUPPLY
+INVOICE INV-20260069
+Date: 2026-09-17
+PO number: PO-30889
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Monitor arm                |   5 |    79.90 |    399.50 |
+| Standing desk              |   1 |   420.00 |    420.00 |
+| Laptop stand               |   3 |    39.00 |    117.00 |
+| Printer paper box          |   1 |    22.75 |     22.75 |
+
+TOTAL DUE (USD): 959.25
+Terms: Net 30

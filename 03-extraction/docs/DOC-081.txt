@@ -1,0 +1,15 @@
+JAFFA CLEANING CO.
+INVOICE INV-20260081
+Date: 2026-09-25
+PO number: PO-63780
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Coffee beans 1kg           |   4 |    31.00 |    124.00 |
+| Catering tray              |   1 |   120.00 |    120.00 |
+| Toner cartridge            |   3 |    64.50 |    193.50 |
+| Laptop stand               |   4 |    39.00 |    156.00 |
+
+TOTAL DUE (USD): 593.50
+Terms: Due on receipt

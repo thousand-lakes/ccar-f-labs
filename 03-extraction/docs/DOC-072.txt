@@ -1,0 +1,13 @@
+NEGEV COFFEE ROASTERS
+INVOICE INV-20260072
+Date: 2026-10-14
+PO number: PO-67686
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Ergonomic chair            |   6 |   189.00 |   1134.00 |
+| Cleaning service (hour)    |   4 |    45.00 |    180.00 |
+
+TOTAL DUE (USD): 1314.00
+Terms: Net 30

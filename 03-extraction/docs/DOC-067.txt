@@ -1,0 +1,10 @@
+From: billing@northwind.example
+Subject: Invoice IN-20260067
+
+Hi team,
+
+Thanks again for the order on October 18th, 2026. As discussed we're billing you for 4 x ergonomic chair at $189.00 each. Your PO was PO-77737.
+That comes to $756.00 in total. 60 days to pay.
+
+Best,
+Accounts, Northwind Furniture

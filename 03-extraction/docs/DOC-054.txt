@@ -1,0 +1,14 @@
+CARMEL PRINT HOUSE
+INVOICE INV-20260054
+Date: 2026-09-19
+PO number: PO-46399
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Catering tray              |   1 |   120.00 |    120.00 |
+| Coffee beans 1kg           |   2 |    31.00 |     62.00 |
+| Toner cartridge            |   4 |    64.50 |    258.00 |
+
+TOTAL DUE (USD): 440.00
+Terms: Due on receipt

@@ -1,0 +1,15 @@
+KINNERET LOGISTICS
+INVOICE INV-20260093
+Date: 2026-11-11
+PO number: PO-91692
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Coffee beans 1kg           |   4 |    31.00 |    124.00 |
+| Cleaning service (hour)    |   6 |    45.00 |    270.00 |
+| Laptop stand               |   2 |    39.00 |     78.00 |
+| Monitor arm                |   2 |    79.90 |    159.80 |
+
+TOTAL DUE (USD): 631.80
+Terms: Payment whenever is convenient for you

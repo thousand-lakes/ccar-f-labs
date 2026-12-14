@@ -1,0 +1,10 @@
+From: billing@carmel.example
+Subject: Invoice IN-20260022
+
+Hi team,
+
+Thanks again for the order on October 21st, 2026. As discussed we're billing you for 3 x ergonomic chair at $189.00 each. Your PO was PO-46349.
+That comes to $567.00 in total. Payable on receipt.
+
+Best,
+Accounts, Carmel Print House

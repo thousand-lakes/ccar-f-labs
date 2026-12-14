@@ -1,0 +1,14 @@
+SHARON CATERING
+INVOICE INV-20260063
+Date: 2026-10-19
+
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Printer paper box          |   1 |    22.75 |     22.75 |
+| Coffee beans 1kg           |   6 |    31.00 |    186.00 |
+| Toner cartridge            |   4 |    64.50 |    258.00 |
+
+TOTAL DUE (USD): 466.75
+Terms: Payment whenever is convenient for you

@@ -1,0 +1,10 @@
+From: billing@sharon.example
+Subject: Invoice IN-20260013
+
+Hi team,
+
+Thanks again for the order on October 20th, 2026. As discussed we're billing you for 4 x coffee beans 1kg at $31.00 each, 6 x printer paper box at $22.75 each, 5 x toner cartridge at $64.50 each.
+That comes to $583.00 in total. Payable on receipt.
+
+Best,
+Accounts, Sharon Catering

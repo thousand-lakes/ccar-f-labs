@@ -1,0 +1,15 @@
+GALIL OFFICE SUPPLY
+INVOICE INV-20260009
+Date: 2026-09-14
+PO number: PO-90426
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Pallet delivery            |   1 |   210.00 |    210.00 |
+| Coffee beans 1kg           |   3 |    31.00 |     93.00 |
+| Cleaning service (hour)    |   6 |    45.00 |    270.00 |
+| Printer paper box          |   1 |    22.75 |     22.75 |
+
+TOTAL DUE (USD): 595.75
+Terms: Payment whenever is convenient for you

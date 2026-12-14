@@ -1,0 +1,14 @@
+SHARON CATERING
+INVOICE INV-20260030
+Date: 2026-11-12
+
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Toner cartridge            |   3 |    64.50 |    193.50 |
+| Cleaning service (hour)    |   4 |    45.00 |    180.00 |
+| Monitor arm                |   4 |    79.90 |    319.60 |
+
+TOTAL DUE (USD): 693.10
+Terms: Payment whenever is convenient for you

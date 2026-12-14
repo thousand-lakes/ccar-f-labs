@@ -1,0 +1,10 @@
+From: billing@negev.example
+Subject: Invoice IN-20260001
+
+Hi team,
+
+Thanks again for the order on September 28th, 2026. As discussed we're billing you for 1 x cleaning service (hour) at $45.00 each, 5 x laptop stand at $39.00 each, 2 x printer paper box at $22.75 each, 6 x monitor arm at $79.90 each. Your PO was PO-85287.
+That comes to $785.40 in total. Please pay within 30 days.
+
+Best,
+Accounts, Negev Coffee Roasters

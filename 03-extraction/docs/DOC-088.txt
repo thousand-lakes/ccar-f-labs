@@ -1,0 +1,10 @@
+From: billing@jaffa.example
+Subject: Invoice IN-20260088
+
+Hi team,
+
+Thanks again for the order on November 3rd, 2026. As discussed we're billing you for 4 x monitor arm at $79.90 each. Your PO was PO-81108.
+That comes to $319.60 in total. Payment due within 15 days.
+
+Best,
+Accounts, Jaffa Cleaning Co.

@@ -1,0 +1,10 @@
+From: billing@negev.example
+Subject: Invoice IN-20260007
+
+Hi team,
+
+Thanks again for the order on October 11th, 2026. As discussed we're billing you for 6 x coffee beans 1kg at $31.00 each, 4 x cleaning service (hour) at $45.00 each, 5 x ergonomic chair at $189.00 each. Your PO was PO-26300.
+That comes to $1,311.00 in total. Payment whenever is convenient for you.
+
+Best,
+Accounts, Negev Coffee Roasters

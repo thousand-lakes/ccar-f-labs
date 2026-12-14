@@ -1,0 +1,10 @@
+From: billing@northwind.example
+Subject: Invoice IN-20260064
+
+Hi team,
+
+Thanks again for the order on November 13th, 2026. As discussed we're billing you for 2 x pallet delivery at $210.00 each, 6 x cleaning service (hour) at $45.00 each. Your PO was PO-46586.
+That comes to $690.00 in total. 60 days to pay.
+
+Best,
+Accounts, Northwind Furniture

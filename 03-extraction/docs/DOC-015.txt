@@ -1,0 +1,13 @@
+GALIL OFFICE SUPPLY
+INVOICE INV-20260015
+Date: 2026-10-25
+PO number: PO-13322
+Bill to: ScaleOps Ltd.
+
+| Description                | Qty | Unit (USD) | Amount (USD) |
+|----------------------------|-----|------------|--------------|
+| Laptop stand               |   2 |    39.00 |     78.00 |
+| Ergonomic chair            |   1 |   189.00 |    189.00 |
+
+TOTAL DUE (USD): 267.00
+Terms: Net 60
