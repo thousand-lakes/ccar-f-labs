@@ -10,6 +10,7 @@ class StockItem:
     quantity: int
     unit_price: float
     reorder_level: int = 5
+    warehouse: str = ""
 
     def value_cents(self) -> int:
         return Money.from_amount(self.unit_price).cents * self.quantity
