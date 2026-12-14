@@ -1,0 +1,6 @@
+[
+  {"customer_id": "C-1001", "name": "Maya Levi", "email": "maya.levi@example.com", "verified": true, "tier": "standard"},
+  {"customer_id": "C-1002", "name": "Daniel Cohen", "email": "daniel.cohen@example.com", "verified": true, "tier": "standard"},
+  {"customer_id": "C-1003", "name": "Daniel Cohen", "email": "dcohen.work@example.com", "verified": true, "tier": "premium"},
+  {"customer_id": "C-1004", "name": "Noa Friedman", "email": "noa.f@example.com", "verified": true, "tier": "standard"}
+]
