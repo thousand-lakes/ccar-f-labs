@@ -1,0 +1,38 @@
+{
+  "doc_id": "DOC-036",
+  "document_type": "invoice",
+  "vendor_name": "NORTHWIND FURNITURE",
+  "invoice_number": "INV-20260036",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-11-02",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Pallet delivery",
+      "quantity": 3,
+      "unit_price": 210.0,
+      "amount": 630.0
+    }
+  ],
+  "stated_total": 630.0,
+  "calculated_total": 630.0,
+  "conflict_detected": false,
+  "payment_terms": "net_15",
+  "payment_terms_detail": null,
+  "document_type_detail": null,
+  "field_confidence": {
+    "calculated_total": 1.0,
+    "conflict_detected": 1.0,
+    "document_type": 0.95,
+    "invoice_date": 0.95,
+    "invoice_number": 0.98,
+    "line_items": 0.98,
+    "payment_terms": 0.95,
+    "po_number": 0.95,
+    "stated_total": 0.99,
+    "vendor_name": 0.95
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

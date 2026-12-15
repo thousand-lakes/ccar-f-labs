@@ -1,0 +1,56 @@
+{
+  "doc_id": "DOC-095",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260095",
+  "po_number": "PO-81256",
+  "po_note": null,
+  "invoice_date": "2026-09-23",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Toner cartridge",
+      "quantity": 5,
+      "unit_price": 64.5,
+      "amount": 322.5
+    },
+    {
+      "description": "Cleaning service",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": 5,
+      "unit_price": 39.0,
+      "amount": 195.0
+    },
+    {
+      "description": "Printer paper box",
+      "quantity": 5,
+      "unit_price": 22.75,
+      "amount": 113.75
+    }
+  ],
+  "stated_total": 676.25,
+  "calculated_total": 676.25,
+  "conflict_detected": false,
+  "payment_terms": "net_15",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "document_type": 0.95,
+    "vendor_name": 0.95,
+    "invoice_number": 0.9,
+    "po_number": 0.9,
+    "invoice_date": 0.7,
+    "stated_total": 0.95,
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "payment_terms": 0.85,
+    "line_items": 0.75
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

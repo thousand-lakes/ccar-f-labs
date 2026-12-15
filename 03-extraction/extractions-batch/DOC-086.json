@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-086",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260086",
+  "po_number": "PO-16036",
+  "po_note": null,
+  "invoice_date": "2026-10-27",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 4,
+      "unit_price": 39.0,
+      "amount": 156.0
+    },
+    {
+      "description": "Monitor arm",
+      "quantity": 4,
+      "unit_price": 79.9,
+      "amount": 319.6
+    },
+    {
+      "description": "Cleaning service",
+      "quantity": 5,
+      "unit_price": 45.0,
+      "amount": 225.0
+    }
+  ],
+  "stated_total": 700.6,
+  "calculated_total": 700.6,
+  "conflict_detected": false,
+  "payment_terms": "net_15",
+  "payment_terms_detail": null
+}

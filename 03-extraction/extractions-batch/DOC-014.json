@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-014",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260014",
+  "po_number": "PO-47217",
+  "po_note": null,
+  "invoice_date": "2026-10-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cleaning service",
+      "quantity": 2,
+      "unit_price": 45.0,
+      "amount": 90.0
+    },
+    {
+      "description": "Printer paper box",
+      "quantity": 2,
+      "unit_price": 22.75,
+      "amount": 45.5
+    }
+  ],
+  "stated_total": 150.5,
+  "calculated_total": 135.5,
+  "conflict_detected": true,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null
+}

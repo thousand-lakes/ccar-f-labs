@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-023",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260023",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-11-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Catering tray",
+      "quantity": 6,
+      "unit_price": 120.0,
+      "amount": 720.0
+    },
+    {
+      "description": "Monitor arm",
+      "quantity": 4,
+      "unit_price": 79.9,
+      "amount": 319.6
+    }
+  ],
+  "stated_total": 1039.6,
+  "calculated_total": 1039.6,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

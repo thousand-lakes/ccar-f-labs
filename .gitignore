@@ -3,3 +3,5 @@ __pycache__/
 .claude/settings.local.json
 **/.claude/settings.local.json
 .env
+.last_batch_id
+.last_failures.json

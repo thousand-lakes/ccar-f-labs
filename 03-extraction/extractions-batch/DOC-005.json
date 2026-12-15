@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-005",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "R-20260005",
+  "po_number": "PO-24993",
+  "po_note": null,
+  "invoice_date": "2026-09-24",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Monitor arm",
+      "quantity": 4,
+      "unit_price": 79.9,
+      "amount": 319.6
+    },
+    {
+      "description": "Catering tray",
+      "quantity": 4,
+      "unit_price": 120.0,
+      "amount": 480.0
+    },
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 1,
+      "unit_price": 31.0,
+      "amount": 31.0
+    }
+  ],
+  "stated_total": 830.6,
+  "calculated_total": 830.6,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

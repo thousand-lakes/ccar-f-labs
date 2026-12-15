@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-070",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260070",
+  "po_number": "PO-22729",
+  "po_note": null,
+  "invoice_date": "2026-10-09",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "ergonomic chair",
+      "quantity": 4,
+      "unit_price": 189.0,
+      "amount": 756.0
+    }
+  ],
+  "stated_total": 756.0,
+  "calculated_total": 756.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

@@ -1,0 +1,38 @@
+{
+  "doc_id": "DOC-071",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260071",
+  "po_number": "PO-47624",
+  "po_note": null,
+  "invoice_date": "2026-09-22",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "2 Pallet delivery",
+      "quantity": 2,
+      "unit_price": 210.0,
+      "amount": 420.0
+    }
+  ],
+  "stated_total": 420.0,
+  "calculated_total": 420.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "document_type": 0.9,
+    "vendor_name": 0.98,
+    "invoice_number": 0.95,
+    "po_number": 0.95,
+    "invoice_date": 0.7,
+    "stated_total": 0.98,
+    "calculated_total": 0.98,
+    "conflict_detected": 0.98,
+    "payment_terms": 0.9,
+    "line_items": 0.95
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

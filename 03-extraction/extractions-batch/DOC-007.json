@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-007",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260007",
+  "po_number": "PO-26300",
+  "po_note": null,
+  "invoice_date": "2026-10-11",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "coffee beans 1kg",
+      "quantity": 6,
+      "unit_price": 31.0,
+      "amount": 186.0
+    },
+    {
+      "description": "cleaning service (hour)",
+      "quantity": 4,
+      "unit_price": 45.0,
+      "amount": 180.0
+    },
+    {
+      "description": "ergonomic chair",
+      "quantity": 5,
+      "unit_price": 189.0,
+      "amount": 945.0
+    }
+  ],
+  "stated_total": 1311.0,
+  "calculated_total": 1311.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear",
+  "payment_terms_detail": null
+}

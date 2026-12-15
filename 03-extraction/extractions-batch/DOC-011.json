@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-011",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260011",
+  "po_number": "PO-10966",
+  "po_note": null,
+  "invoice_date": "2026-10-05",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Pallet delivery",
+      "quantity": 4,
+      "unit_price": 210.0,
+      "amount": 840.0
+    },
+    {
+      "description": "Standing desk",
+      "quantity": 3,
+      "unit_price": 420.0,
+      "amount": 1260.0
+    },
+    {
+      "description": "Cleaning service",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    }
+  ],
+  "stated_total": 2145.0,
+  "calculated_total": 2145.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

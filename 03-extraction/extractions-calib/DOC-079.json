@@ -1,0 +1,56 @@
+{
+  "doc_id": "DOC-079",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "IN-20260079",
+  "po_number": "PO-48276",
+  "po_note": null,
+  "invoice_date": "2026-09-16",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "cleaning service (hour)",
+      "quantity": 6,
+      "unit_price": 45.0,
+      "amount": 270.0
+    },
+    {
+      "description": "printer paper box",
+      "quantity": 4,
+      "unit_price": 22.75,
+      "amount": 91.0
+    },
+    {
+      "description": "pallet delivery",
+      "quantity": 3,
+      "unit_price": 210.0,
+      "amount": 630.0
+    },
+    {
+      "description": "toner cartridge",
+      "quantity": 2,
+      "unit_price": 64.5,
+      "amount": 129.0
+    }
+  ],
+  "stated_total": 1120.0,
+  "calculated_total": 1120.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear",
+  "payment_terms_detail": "Payment whenever is convenient for you.",
+  "field_confidence": {
+    "calculated_total": 0.98,
+    "conflict_detected": 0.95,
+    "document_type": 0.9,
+    "invoice_date": 0.6,
+    "invoice_number": 0.98,
+    "line_items": 0.95,
+    "payment_terms": 0.9,
+    "po_number": 0.98,
+    "stated_total": 0.98,
+    "vendor_name": 0.95
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

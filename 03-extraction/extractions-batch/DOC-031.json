@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-031",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "IN-20260031",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-11-02",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "cleaning service (hour)",
+      "quantity": 5,
+      "unit_price": 45.0,
+      "amount": 225.0
+    },
+    {
+      "description": "toner cartridge",
+      "quantity": 6,
+      "unit_price": 64.5,
+      "amount": 387.0
+    }
+  ],
+  "stated_total": 612.0,
+  "calculated_total": 612.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-053",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260053",
+  "po_number": "PO-22249",
+  "po_note": null,
+  "invoice_date": "2026-10-04",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic chair",
+      "quantity": 4,
+      "unit_price": 189.0,
+      "amount": 756.0
+    }
+  ],
+  "stated_total": 756.0,
+  "calculated_total": 756.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

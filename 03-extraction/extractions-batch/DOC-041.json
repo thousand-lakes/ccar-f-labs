@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-041",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "R-20260041",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-09-09",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 4,
+      "unit_price": 39.0,
+      "amount": 156.0
+    },
+    {
+      "description": "Ergonomic chair",
+      "quantity": 2,
+      "unit_price": 189.0,
+      "amount": 378.0
+    }
+  ],
+  "stated_total": 534.0,
+  "calculated_total": 534.0,
+  "conflict_detected": false,
+  "payment_terms": "net_15",
+  "payment_terms_detail": null
+}

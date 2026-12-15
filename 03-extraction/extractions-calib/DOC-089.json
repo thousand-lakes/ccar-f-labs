@@ -1,0 +1,44 @@
+{
+  "doc_id": "DOC-089",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "R-20260089",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-29",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Standing desk",
+      "quantity": 5,
+      "unit_price": 420.0,
+      "amount": 2100.0
+    },
+    {
+      "description": "Monitor arm",
+      "quantity": 3,
+      "unit_price": 79.9,
+      "amount": 239.7
+    }
+  ],
+  "stated_total": 2339.7,
+  "calculated_total": 2339.7,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "calculated_total": 0.97,
+    "conflict_detected": 0.97,
+    "document_type": 0.9,
+    "invoice_date": 0.8,
+    "invoice_number": 0.97,
+    "line_items": 0.95,
+    "payment_terms": 0.9,
+    "po_number": 0.95,
+    "stated_total": 0.97,
+    "vendor_name": 0.9
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-043",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260043",
+  "po_number": "PO-92901",
+  "po_note": null,
+  "invoice_date": "2026-09-14",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "monitor arm",
+      "quantity": 6,
+      "unit_price": 79.9,
+      "amount": 479.4
+    },
+    {
+      "description": "cleaning service (hour)",
+      "quantity": 3,
+      "unit_price": 45.0,
+      "amount": 135.0
+    }
+  ],
+  "stated_total": 614.4,
+  "calculated_total": 614.4,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

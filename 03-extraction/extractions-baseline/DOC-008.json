@@ -1,0 +1,23 @@
+{
+  "doc_id": "DOC-008",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260008",
+  "po_number": "PO-20394",
+  "invoice_date": "2026-01-09",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Standing desk",
+      "quantity": 5,
+      "unit_price": 420.0,
+      "amount": 2100.0
+    }
+  ],
+  "stated_total": 2120.5,
+  "calculated_total": 2100.0,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-038",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260038",
+  "po_number": "PO-88810",
+  "po_note": null,
+  "invoice_date": "2026-09-05",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 1,
+      "unit_price": 31.0,
+      "amount": 31.0
+    },
+    {
+      "description": "Monitor arm",
+      "quantity": 2,
+      "unit_price": 79.9,
+      "amount": 159.8
+    },
+    {
+      "description": "Cleaning service",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    }
+  ],
+  "stated_total": 235.8,
+  "calculated_total": 235.8,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

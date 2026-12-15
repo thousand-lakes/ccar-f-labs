@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-057",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "INV-20260057",
+  "po_number": null,
+  "po_note": "see attached master agreement",
+  "invoice_date": "2026-11-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 3,
+      "unit_price": 31.0,
+      "amount": 93.0
+    },
+    {
+      "description": "Toner cartridge",
+      "quantity": 4,
+      "unit_price": 64.5,
+      "amount": 258.0
+    }
+  ],
+  "stated_total": 351.0,
+  "calculated_total": 351.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

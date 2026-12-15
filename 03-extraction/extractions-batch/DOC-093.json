@@ -1,0 +1,42 @@
+{
+  "doc_id": "DOC-093",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "INV-20260093",
+  "po_number": "PO-91692",
+  "po_note": null,
+  "invoice_date": "2026-11-11",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 4,
+      "unit_price": 31.0,
+      "amount": 124.0
+    },
+    {
+      "description": "Cleaning service (hour)",
+      "quantity": 6,
+      "unit_price": 45.0,
+      "amount": 270.0
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": 2,
+      "unit_price": 39.0,
+      "amount": 78.0
+    },
+    {
+      "description": "Monitor arm",
+      "quantity": 2,
+      "unit_price": 79.9,
+      "amount": 159.8
+    }
+  ],
+  "stated_total": 631.8,
+  "calculated_total": 631.8,
+  "conflict_detected": false,
+  "payment_terms": "unclear",
+  "payment_terms_detail": "Payment whenever is convenient for you"
+}

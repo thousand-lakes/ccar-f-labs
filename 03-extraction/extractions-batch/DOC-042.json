@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-042",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260042",
+  "po_number": "PO-20732",
+  "po_note": null,
+  "invoice_date": "2026-10-18",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 1,
+      "unit_price": 39.0,
+      "amount": 39.0
+    },
+    {
+      "description": "Catering tray",
+      "quantity": 1,
+      "unit_price": 120.0,
+      "amount": 120.0
+    }
+  ],
+  "stated_total": 159.0,
+  "calculated_total": 159.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

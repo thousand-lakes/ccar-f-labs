@@ -1,0 +1,56 @@
+{
+  "doc_id": "DOC-081",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260081",
+  "po_number": "PO-63780",
+  "po_note": null,
+  "invoice_date": "2026-09-25",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 4,
+      "unit_price": 31.0,
+      "amount": 124.0
+    },
+    {
+      "description": "Catering tray",
+      "quantity": 1,
+      "unit_price": 120.0,
+      "amount": 120.0
+    },
+    {
+      "description": "Toner cartridge",
+      "quantity": 3,
+      "unit_price": 64.5,
+      "amount": 193.5
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": 4,
+      "unit_price": 39.0,
+      "amount": 156.0
+    }
+  ],
+  "stated_total": 593.5,
+  "calculated_total": 593.5,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "document_type": 0.97,
+    "invoice_date": 0.97,
+    "invoice_number": 0.97,
+    "line_items": 0.93,
+    "payment_terms": 0.95,
+    "po_number": 0.97,
+    "stated_total": 0.97,
+    "vendor_name": 0.93
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

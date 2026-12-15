@@ -1,0 +1,52 @@
+{
+  "doc_id": "DOC-049",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260049",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-21",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "coffee beans 1kg",
+      "quantity": 6,
+      "unit_price": 31.0,
+      "amount": 186.0
+    },
+    {
+      "description": "standing desk",
+      "quantity": 1,
+      "unit_price": 420.0,
+      "amount": 420.0
+    },
+    {
+      "description": "ergonomic chair",
+      "quantity": 3,
+      "unit_price": 189.0,
+      "amount": 567.0
+    }
+  ],
+  "stated_total": 1163.0,
+  "calculated_total": 1173.0,
+  "conflict_detected": true,
+  "payment_terms": "other",
+  "payment_terms_detail": "60 days to pay",
+  "field_confidence": {
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "document_type": 0.7,
+    "invoice_date": 0.5,
+    "invoice_number": 0.95,
+    "line_items": 0.95,
+    "payment_terms": 0.9,
+    "po_number": 0.9,
+    "stated_total": 0.95,
+    "vendor_name": 0.9
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "stated total differs from line items"
+  ]
+}

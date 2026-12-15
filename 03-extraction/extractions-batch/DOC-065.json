@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-065",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "R-20260065",
+  "po_number": "PO-98701",
+  "po_note": null,
+  "invoice_date": "2026-10-16",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 3,
+      "unit_price": 31.0,
+      "amount": 93.0
+    },
+    {
+      "description": "Standing desk",
+      "quantity": 1,
+      "unit_price": 420.0,
+      "amount": 420.0
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": 4,
+      "unit_price": 39.0,
+      "amount": 156.0
+    }
+  ],
+  "stated_total": 669.0,
+  "calculated_total": 669.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear",
+  "payment_terms_detail": "Payment whenever is convenient for you"
+}

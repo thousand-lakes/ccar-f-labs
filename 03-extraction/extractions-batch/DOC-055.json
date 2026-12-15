@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-055",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "IN-20260055",
+  "po_number": "PO-74967",
+  "po_note": null,
+  "invoice_date": "2026-10-06",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "pallet delivery",
+      "quantity": 1,
+      "unit_price": 210.0,
+      "amount": 210.0
+    }
+  ],
+  "stated_total": 210.0,
+  "calculated_total": 210.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

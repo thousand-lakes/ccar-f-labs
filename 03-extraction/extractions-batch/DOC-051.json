@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-051",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "INV-20260051",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-18",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Pallet delivery",
+      "quantity": 2,
+      "unit_price": 210.0,
+      "amount": 420.0
+    },
+    {
+      "description": "Standing desk",
+      "quantity": 6,
+      "unit_price": 420.0,
+      "amount": 2520.0
+    }
+  ],
+  "stated_total": 2940.0,
+  "calculated_total": 2940.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

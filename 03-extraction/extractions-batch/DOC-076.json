@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-076",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "IN-20260076",
+  "po_number": "PO-16545",
+  "po_note": null,
+  "invoice_date": "2026-10-06",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "pallet delivery",
+      "quantity": 4,
+      "unit_price": 210.0,
+      "amount": 840.0
+    }
+  ],
+  "stated_total": 860.5,
+  "calculated_total": 840.0,
+  "conflict_detected": true,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null
+}

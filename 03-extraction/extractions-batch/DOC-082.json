@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-082",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "IN-20260082",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-09-15",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "printer paper box",
+      "quantity": 1,
+      "unit_price": 22.75,
+      "amount": 22.75
+    },
+    {
+      "description": "standing desk",
+      "quantity": 5,
+      "unit_price": 420.0,
+      "amount": 2100.0
+    }
+  ],
+  "stated_total": 2143.25,
+  "calculated_total": 2122.75,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

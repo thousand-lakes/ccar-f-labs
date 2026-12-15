@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-098",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Blue Harbor IT",
+  "invoice_number": "R-20260098",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-09-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Standing desk",
+      "quantity": 6,
+      "unit_price": 420.0,
+      "amount": 2520.0
+    },
+    {
+      "description": "Cleaning service",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    },
+    {
+      "description": "Toner cartridge",
+      "quantity": 6,
+      "unit_price": 64.5,
+      "amount": 387.0
+    }
+  ],
+  "stated_total": 2952.0,
+  "calculated_total": 2952.0,
+  "conflict_detected": false,
+  "payment_terms": "unclear",
+  "payment_terms_detail": null
+}

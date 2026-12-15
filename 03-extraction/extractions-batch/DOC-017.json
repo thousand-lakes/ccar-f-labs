@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-017",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "R-20260017",
+  "po_number": "PO-62933",
+  "po_note": null,
+  "invoice_date": "2026-10-04",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic chair",
+      "quantity": 3,
+      "unit_price": 189.0,
+      "amount": 567.0
+    }
+  ],
+  "stated_total": 567.0,
+  "calculated_total": 567.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

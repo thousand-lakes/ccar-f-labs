@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-056",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "R-20260056",
+  "po_number": "PO-35703",
+  "po_note": null,
+  "invoice_date": "2026-09-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Toner cartridge",
+      "quantity": 2,
+      "unit_price": 64.5,
+      "amount": 129.0
+    },
+    {
+      "description": "Ergonomic chair",
+      "quantity": 6,
+      "unit_price": 189.0,
+      "amount": 1134.0
+    }
+  ],
+  "stated_total": 1253.0,
+  "calculated_total": 1263.0,
+  "conflict_detected": true,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

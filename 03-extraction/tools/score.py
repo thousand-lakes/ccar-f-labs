@@ -2,6 +2,7 @@
 
     python3 tools/score.py                 # scores extractions/*.json
     python3 tools/score.py --sample 10     # also draw a stratified review sample
+    python3 tools/score.py --dir extractions-batch   # score another folder
 
 If extractions include "field_confidence": {"<field>": 0.0-1.0, ...}, the script
 also shows accuracy per confidence band, so you can calibrate a review
@@ -33,7 +34,8 @@ def same(field, got, want):
 
 def main():
     labels = {l["doc_id"]: l for l in json.loads((HERE / "labels.json").read_text())}
-    exs = [json.loads(f.read_text()) for f in sorted((HERE / "extractions").glob("*.json"))]
+    src = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "extractions"
+    exs = [json.loads(f.read_text()) for f in sorted((HERE / src).glob("*.json"))]
     if not exs:
         sys.exit("No extractions/*.json yet.")
     by_field, by_layout_field, bands = defaultdict(list), defaultdict(list), defaultdict(list)

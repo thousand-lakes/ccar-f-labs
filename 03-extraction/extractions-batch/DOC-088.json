@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-088",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "IN-20260088",
+  "po_number": "PO-81108",
+  "po_note": null,
+  "invoice_date": "2026-11-03",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "monitor arm",
+      "quantity": 4,
+      "unit_price": 79.9,
+      "amount": 319.6
+    }
+  ],
+  "stated_total": 319.6,
+  "calculated_total": 319.6,
+  "conflict_detected": false,
+  "payment_terms": "net_15",
+  "payment_terms_detail": null
+}

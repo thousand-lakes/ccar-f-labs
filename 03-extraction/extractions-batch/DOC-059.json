@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-059",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "R-20260059",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-29",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 5,
+      "unit_price": 39.0,
+      "amount": 195.0
+    }
+  ],
+  "stated_total": 195.0,
+  "calculated_total": 195.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

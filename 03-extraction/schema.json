@@ -1,0 +1,192 @@
+{
+  "type": "object",
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "invoice",
+        "receipt",
+        "other"
+      ],
+      "description": "Use 'other' for any document type not listed, and name it in document_type_detail."
+    },
+    "document_type_detail": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Required when document_type is 'other' (e.g. 'credit note'); otherwise null."
+    },
+    "vendor_name": {
+      "type": "string"
+    },
+    "invoice_number": {
+      "type": "string",
+      "description": "Invoice or receipt number exactly as written."
+    },
+    "po_number": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Purchase order number exactly as written. null if the document has no PO number or only refers to another document for it. Never invent one."
+    },
+    "po_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "If the document mentions a PO but does not give its number (e.g. 'see attached master agreement'), copy that wording here and set po_number to null. Otherwise null."
+    },
+    "invoice_date": {
+      "type": "string",
+      "description": "Format YYYY-MM-DD."
+    },
+    "currency": {
+      "type": "string",
+      "description": "ISO code, e.g. USD."
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "unit_price": {
+            "type": "number"
+          },
+          "amount": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "description",
+          "quantity",
+          "unit_price",
+          "amount"
+        ]
+      }
+    },
+    "stated_total": {
+      "type": "number",
+      "description": "The total as printed on the document."
+    },
+    "calculated_total": {
+      "type": "number",
+      "description": "Sum of line item amounts."
+    },
+    "conflict_detected": {
+      "type": "boolean",
+      "description": "true if stated_total and calculated_total differ."
+    },
+    "payment_terms": {
+      "type": "string",
+      "enum": [
+        "net_15",
+        "net_30",
+        "net_60",
+        "due_on_receipt",
+        "unclear",
+        "other"
+      ],
+      "description": "'unclear' if terms are vague or absent; 'other' for clear terms not in the list, with the wording in payment_terms_detail."
+    },
+    "payment_terms_detail": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The terms as written; required when payment_terms is 'other'."
+    },
+    "field_confidence": {
+      "type": "object",
+      "description": "Your confidence (0-1) that each extracted field is correct. Lower it when the document is ambiguous for that field (unclear date order, vague wording, values you had to infer).",
+      "properties": {
+        "document_type": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "vendor_name": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "invoice_number": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "po_number": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "invoice_date": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "stated_total": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "calculated_total": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "conflict_detected": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "payment_terms": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "line_items": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "document_type",
+        "vendor_name",
+        "invoice_number",
+        "po_number",
+        "invoice_date",
+        "stated_total",
+        "calculated_total",
+        "conflict_detected",
+        "payment_terms",
+        "line_items"
+      ]
+    }
+  },
+  "required": [
+    "document_type",
+    "document_type_detail",
+    "vendor_name",
+    "invoice_number",
+    "po_number",
+    "po_note",
+    "invoice_date",
+    "currency",
+    "line_items",
+    "stated_total",
+    "calculated_total",
+    "conflict_detected",
+    "payment_terms",
+    "payment_terms_detail",
+    "field_confidence"
+  ]
+}

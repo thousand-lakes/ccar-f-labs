@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-087",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "NEGEV COFFEE ROASTERS",
+  "invoice_number": "INV-20260087",
+  "po_number": "PO-96762",
+  "po_note": null,
+  "invoice_date": "2026-10-08",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Toner cartridge",
+      "quantity": 2,
+      "unit_price": 64.5,
+      "amount": 129.0
+    },
+    {
+      "description": "Standing desk",
+      "quantity": 5,
+      "unit_price": 420.0,
+      "amount": 2100.0
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": 1,
+      "unit_price": 39.0,
+      "amount": 39.0
+    }
+  ],
+  "stated_total": 2268.0,
+  "calculated_total": 2268.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

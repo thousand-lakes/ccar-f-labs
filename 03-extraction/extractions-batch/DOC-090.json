@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-090",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "INV-20260090",
+  "po_number": "PO-66784",
+  "po_note": null,
+  "invoice_date": "2026-09-11",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cleaning service (hour)",
+      "quantity": 4,
+      "unit_price": 45.0,
+      "amount": 180.0
+    },
+    {
+      "description": "Pallet delivery",
+      "quantity": 3,
+      "unit_price": 210.0,
+      "amount": 630.0
+    }
+  ],
+  "stated_total": 810.0,
+  "calculated_total": 810.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

@@ -1,0 +1,38 @@
+{
+  "doc_id": "DOC-013",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260013",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-20",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "coffee beans 1kg",
+      "quantity": 4,
+      "unit_price": 31.0,
+      "amount": 124.0
+    },
+    {
+      "description": "printer paper box",
+      "quantity": 6,
+      "unit_price": 22.75,
+      "amount": 136.5
+    },
+    {
+      "description": "toner cartridge",
+      "quantity": 5,
+      "unit_price": 64.5,
+      "amount": 322.5
+    }
+  ],
+  "stated_total": 583.0,
+  "calculated_total": 583.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null,
+  "needs_review": false,
+  "review_reasons": []
+}

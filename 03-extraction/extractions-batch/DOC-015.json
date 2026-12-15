@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-015",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Galil Office Supply",
+  "invoice_number": "INV-20260015",
+  "po_number": "PO-13322",
+  "po_note": null,
+  "invoice_date": "2026-10-25",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 2,
+      "unit_price": 39.0,
+      "amount": 78.0
+    },
+    {
+      "description": "Ergonomic chair",
+      "quantity": 1,
+      "unit_price": 189.0,
+      "amount": 189.0
+    }
+  ],
+  "stated_total": 267.0,
+  "calculated_total": 267.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null
+}

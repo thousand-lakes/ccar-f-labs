@@ -1,0 +1,40 @@
+{
+  "doc_id": "DOC-061",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260061",
+  "po_number": "PO-11724",
+  "po_note": null,
+  "invoice_date": "2026-11-10",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "catering tray",
+      "quantity": 1,
+      "unit_price": 120.0,
+      "amount": 120.0
+    }
+  ],
+  "stated_total": 110.0,
+  "calculated_total": 120.0,
+  "conflict_detected": true,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "document_type": 0.7,
+    "invoice_date": 0.5,
+    "invoice_number": 0.9,
+    "line_items": 0.9,
+    "payment_terms": 0.9,
+    "po_number": 0.9,
+    "stated_total": 0.9,
+    "vendor_name": 0.85
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "stated total differs from line items"
+  ]
+}

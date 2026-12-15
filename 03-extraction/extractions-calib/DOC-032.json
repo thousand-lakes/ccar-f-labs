@@ -1,0 +1,56 @@
+{
+  "doc_id": "DOC-032",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Kinneret Logistics",
+  "invoice_number": "R-20260032",
+  "po_number": "PO-40072",
+  "po_note": null,
+  "invoice_date": "2026-10-17",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 2,
+      "unit_price": 39.0,
+      "amount": 78.0
+    },
+    {
+      "description": "Catering tray",
+      "quantity": 3,
+      "unit_price": 120.0,
+      "amount": 360.0
+    },
+    {
+      "description": "Ergonomic chair",
+      "quantity": 5,
+      "unit_price": 189.0,
+      "amount": 945.0
+    },
+    {
+      "description": "Pallet delivery",
+      "quantity": 3,
+      "unit_price": 210.0,
+      "amount": 630.0
+    }
+  ],
+  "stated_total": 2013.0,
+  "calculated_total": 2013.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "document_type": 0.95,
+    "invoice_date": 0.7,
+    "invoice_number": 0.95,
+    "line_items": 0.9,
+    "payment_terms": 0.9,
+    "po_number": 0.95,
+    "stated_total": 0.95,
+    "vendor_name": 0.95
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

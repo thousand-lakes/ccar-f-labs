@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-073",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260073",
+  "po_number": "PO-90158",
+  "po_note": null,
+  "invoice_date": "2026-09-05",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "catering tray",
+      "quantity": 1,
+      "unit_price": 120.0,
+      "amount": 120.0
+    },
+    {
+      "description": "toner cartridge",
+      "quantity": 4,
+      "unit_price": 64.5,
+      "amount": 258.0
+    }
+  ],
+  "stated_total": 378.0,
+  "calculated_total": 378.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null
+}

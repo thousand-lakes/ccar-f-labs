@@ -1,0 +1,42 @@
+{
+  "doc_id": "DOC-001",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Negev Coffee Roasters",
+  "invoice_number": "IN-20260001",
+  "po_number": "PO-85287",
+  "po_note": null,
+  "invoice_date": "2026-09-28",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "cleaning service (hour)",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    },
+    {
+      "description": "laptop stand",
+      "quantity": 5,
+      "unit_price": 39.0,
+      "amount": 195.0
+    },
+    {
+      "description": "printer paper box",
+      "quantity": 2,
+      "unit_price": 22.75,
+      "amount": 45.5
+    },
+    {
+      "description": "monitor arm",
+      "quantity": 6,
+      "unit_price": 79.9,
+      "amount": 479.4
+    }
+  ],
+  "stated_total": 785.4,
+  "calculated_total": 764.9,
+  "conflict_detected": true,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

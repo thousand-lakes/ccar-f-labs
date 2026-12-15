@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-083",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "R-20260083",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-25",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic chair",
+      "quantity": 4,
+      "unit_price": 189.0,
+      "amount": 756.0
+    },
+    {
+      "description": "Catering tray",
+      "quantity": 3,
+      "unit_price": 120.0,
+      "amount": 360.0
+    }
+  ],
+  "stated_total": 1106.0,
+  "calculated_total": 1116.0,
+  "conflict_detected": true,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

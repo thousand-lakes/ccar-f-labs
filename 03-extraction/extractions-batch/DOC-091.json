@@ -1,0 +1,30 @@
+{
+  "doc_id": "DOC-091",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Northwind Furniture",
+  "invoice_number": "IN-20260091",
+  "po_number": null,
+  "po_note": "The PO reference is in the framework contract you signed with us.",
+  "invoice_date": "2026-10-30",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "standing desk",
+      "quantity": 1,
+      "unit_price": 420.0,
+      "amount": 420.0
+    },
+    {
+      "description": "ergonomic chair",
+      "quantity": 5,
+      "unit_price": 189.0,
+      "amount": 945.0
+    }
+  ],
+  "stated_total": 1365.0,
+  "calculated_total": 1365.0,
+  "conflict_detected": false,
+  "payment_terms": "due_on_receipt",
+  "payment_terms_detail": null
+}

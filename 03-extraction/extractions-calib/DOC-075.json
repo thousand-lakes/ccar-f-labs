@@ -1,0 +1,40 @@
+{
+  "doc_id": "DOC-075",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "INV-20260075",
+  "po_number": null,
+  "po_note": "see attached master agreement",
+  "invoice_date": "2026-11-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Laptop stand",
+      "quantity": 4,
+      "unit_price": 39.0,
+      "amount": 156.0
+    }
+  ],
+  "stated_total": 156.0,
+  "calculated_total": 156.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null,
+  "field_confidence": {
+    "document_type": 0.9,
+    "vendor_name": 0.9,
+    "invoice_number": 0.95,
+    "po_number": 0.9,
+    "invoice_date": 0.95,
+    "stated_total": 0.95,
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "payment_terms": 0.95,
+    "line_items": 0.9
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "PO referenced but not in this document: see attached master agreement"
+  ]
+}

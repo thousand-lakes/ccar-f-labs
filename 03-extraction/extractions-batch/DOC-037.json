@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-037",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Carmel Print House",
+  "invoice_number": "IN-20260037",
+  "po_number": "PO-51517",
+  "po_note": null,
+  "invoice_date": "2026-10-24",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "cleaning service (hour)",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    },
+    {
+      "description": "pallet delivery",
+      "quantity": 5,
+      "unit_price": 210.0,
+      "amount": 1050.0
+    },
+    {
+      "description": "catering tray",
+      "quantity": 2,
+      "unit_price": 120.0,
+      "amount": 240.0
+    }
+  ],
+  "stated_total": 1335.0,
+  "calculated_total": 1335.0,
+  "conflict_detected": false,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null
+}

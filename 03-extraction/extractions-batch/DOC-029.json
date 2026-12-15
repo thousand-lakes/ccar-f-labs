@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-029",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260029",
+  "po_number": "PO-31973",
+  "po_note": null,
+  "invoice_date": "2026-10-19",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Printer paper box",
+      "quantity": 1,
+      "unit_price": 22.75,
+      "amount": 22.75
+    }
+  ],
+  "stated_total": 22.75,
+  "calculated_total": 22.75,
+  "conflict_detected": false,
+  "payment_terms": "unclear",
+  "payment_terms_detail": null
+}

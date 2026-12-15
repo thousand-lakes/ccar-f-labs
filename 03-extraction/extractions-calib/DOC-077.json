@@ -1,0 +1,56 @@
+{
+  "doc_id": "DOC-077",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260077",
+  "po_number": "PO-23752",
+  "po_note": null,
+  "invoice_date": "2026-06-10",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Standing desk",
+      "quantity": 1,
+      "unit_price": 420.0,
+      "amount": 420.0
+    },
+    {
+      "description": "Ergonomic chair",
+      "quantity": 4,
+      "unit_price": 189.0,
+      "amount": 756.0
+    },
+    {
+      "description": "Laptop stand",
+      "quantity": 4,
+      "unit_price": 39.0,
+      "amount": 156.0
+    },
+    {
+      "description": "Coffee beans 1kg",
+      "quantity": 2,
+      "unit_price": 31.0,
+      "amount": 62.0
+    }
+  ],
+  "stated_total": 1394.0,
+  "calculated_total": 1394.0,
+  "conflict_detected": false,
+  "payment_terms": "other",
+  "payment_terms_detail": "60 days to pay",
+  "field_confidence": {
+    "calculated_total": 0.95,
+    "conflict_detected": 0.95,
+    "document_type": 0.9,
+    "invoice_date": 0.7,
+    "invoice_number": 0.95,
+    "line_items": 0.9,
+    "payment_terms": 0.8,
+    "po_number": 0.9,
+    "stated_total": 0.95,
+    "vendor_name": 0.95
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

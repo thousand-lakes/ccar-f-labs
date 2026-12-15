@@ -1,0 +1,36 @@
+{
+  "doc_id": "DOC-020",
+  "document_type": "receipt",
+  "document_type_detail": null,
+  "vendor_name": "Jaffa Cleaning Co.",
+  "invoice_number": "R-20260020",
+  "po_number": null,
+  "po_note": null,
+  "invoice_date": "2026-10-09",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Cleaning service",
+      "quantity": 1,
+      "unit_price": 45.0,
+      "amount": 45.0
+    },
+    {
+      "description": "Printer paper box",
+      "quantity": 3,
+      "unit_price": 22.75,
+      "amount": 68.25
+    },
+    {
+      "description": "Catering tray",
+      "quantity": 4,
+      "unit_price": 120.0,
+      "amount": 480.0
+    }
+  ],
+  "stated_total": 593.25,
+  "calculated_total": 593.25,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null
+}

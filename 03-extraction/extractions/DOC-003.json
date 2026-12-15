@@ -1,0 +1,26 @@
+{
+  "doc_id": "DOC-003",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "NEGEV COFFEE ROASTERS",
+  "invoice_number": "INV-20260003",
+  "po_number": "PO-35236",
+  "po_note": null,
+  "invoice_date": "2026-11-14",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic chair",
+      "quantity": 2,
+      "unit_price": 189.0,
+      "amount": 378.0
+    }
+  ],
+  "stated_total": 378.0,
+  "calculated_total": 378.0,
+  "conflict_detected": false,
+  "payment_terms": "net_30",
+  "payment_terms_detail": null,
+  "needs_review": false,
+  "review_reasons": []
+}

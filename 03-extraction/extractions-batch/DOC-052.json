@@ -1,0 +1,24 @@
+{
+  "doc_id": "DOC-052",
+  "document_type": "invoice",
+  "document_type_detail": null,
+  "vendor_name": "Sharon Catering",
+  "invoice_number": "IN-20260052",
+  "po_number": "PO-84998",
+  "po_note": null,
+  "invoice_date": "2026-10-27",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "printer paper box",
+      "quantity": 5,
+      "unit_price": 22.75,
+      "amount": 113.75
+    }
+  ],
+  "stated_total": 113.75,
+  "calculated_total": 113.75,
+  "conflict_detected": false,
+  "payment_terms": "net_60",
+  "payment_terms_detail": null
+}
